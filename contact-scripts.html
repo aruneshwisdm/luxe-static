@@ -1,0 +1,108 @@
+<script>
+    (function () {
+      'use strict';
+
+      var toggle = document.querySelector('.luxe-navbar-toggle');
+      var menu = document.getElementById('luxe-mobile-menu');
+      var close = document.querySelector('.luxe-navbar-mobile-close');
+
+      if (!toggle || !menu || !close) return;
+
+      function openMenu() {
+        menu.classList.add('is-open');
+        toggle.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+        close.focus();
+      }
+
+      function closeMenu() {
+        menu.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        toggle.focus();
+      }
+
+      toggle.addEventListener('click', openMenu);
+      close.addEventListener('click', closeMenu);
+
+      // Close on Escape key
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && menu.classList.contains('is-open')) {
+          closeMenu();
+        }
+      });
+
+      // Close on backdrop click
+      menu.addEventListener('click', function (e) {
+        if (e.target === menu) {
+          closeMenu();
+        }
+      });
+    })();
+  </script>
+<script>
+    (function () {
+      'use strict';
+
+      var form = document.querySelector('[data-wf-form="contact-form"]');
+      if (!form) return;
+
+      var successEl = document.querySelector('.luxe-form-success');
+      var errorBanner = document.querySelector('.luxe-form-error-banner');
+
+      form.addEventListener('submit', function (e) {
+        // In Webflow, native form handling takes over.
+        // This script provides the success state + redirect behavior.
+        // For standalone preview, we prevent default.
+
+        e.preventDefault();
+
+        // Basic client-side validation
+        var valid = true;
+        var requiredFields = form.querySelectorAll('[required]');
+        requiredFields.forEach(function (field) {
+          var group = field.closest('.luxe-form-group');
+          if (!field.value.trim()) {
+            valid = false;
+            if (group) group.classList.add('is-error');
+            field.classList.add('is-error');
+          } else {
+            if (group) group.classList.remove('is-error');
+            field.classList.remove('is-error');
+          }
+        });
+
+        // Email format check
+        var emailField = form.querySelector('[type="email"]');
+        if (emailField && emailField.value) {
+          var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailPattern.test(emailField.value)) {
+            valid = false;
+            var emailGroup = emailField.closest('.luxe-form-group');
+            if (emailGroup) emailGroup.classList.add('is-error');
+            emailField.classList.add('is-error');
+          }
+        }
+
+        if (!valid) return;
+
+        // Show success state
+        form.style.display = 'none';
+        if (errorBanner) errorBanner.style.display = 'none';
+        if (successEl) successEl.style.display = 'block';
+
+        // Redirect after 2 seconds
+        setTimeout(function () {
+          window.location.href = '/thank-you';
+        }, 2000);
+      });
+
+      // Clear error on input
+      form.addEventListener('input', function (e) {
+        var field = e.target;
+        var group = field.closest('.luxe-form-group');
+        if (group) group.classList.remove('is-error');
+        field.classList.remove('is-error');
+      });
+    })();
+  </script>

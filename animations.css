@@ -1,0 +1,737 @@
+/* ==========================================================================
+   LUXE Motion System — animations.css
+   Luxury Travel Website | Webflow Custom Code (Embed in <head> or site-wide CSS)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   CSS Custom Properties — Motion Tokens
+   -------------------------------------------------------------------------- */
+
+:root {
+  /* Easing */
+  --luxe-ease-default: cubic-bezier(0.25, 0.1, 0.25, 1.0);
+  --luxe-ease-out: cubic-bezier(0.0, 0.0, 0.2, 1.0);
+  --luxe-ease-in-out: cubic-bezier(0.42, 0.0, 0.58, 1.0);
+
+  /* Durations */
+  --luxe-duration-fast: 0.25s;
+  --luxe-duration-normal: 0.3s;
+  --luxe-duration-medium: 0.6s;
+  --luxe-duration-slow: 0.8s;
+  --luxe-duration-hero: 1.0s;
+
+  /* Translate distances */
+  --luxe-translate-sm: 12px;
+  --luxe-translate-md: 16px;
+  --luxe-translate-lg: 20px;
+  --luxe-translate-hero: 24px;
+
+  /* Hover lifts */
+  --luxe-lift-sm: -4px;
+  --luxe-lift-md: -6px;
+
+  /* Shadows (matching spec tokens) */
+  --luxe-shadow-card: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --luxe-shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.10);
+  --luxe-shadow-glass: 0 12px 40px rgba(0, 0, 0, 0.12);
+  --luxe-shadow-navbar: 0 1px 0 var(--color-border, #E8E4DE), 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+
+/* ==========================================================================
+   KEYFRAMES
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Fade Up — Primary entrance animation
+   Used by: value props, hotel cards, amenity grid, membership card, final CTA
+   -------------------------------------------------------------------------- */
+
+@keyframes luxe-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(var(--luxe-translate-md));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Fade In — Simple opacity transition
+   Used by: fallback for reduced motion, testimonial crossfade
+   -------------------------------------------------------------------------- */
+
+@keyframes luxe-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Fade Out — For crossfade transitions
+   -------------------------------------------------------------------------- */
+
+@keyframes luxe-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Hero Panel Entrance — Fade up + scale from 0.98 to 1
+   Used by: Hero glass panel (page load, 0.3s delay)
+   -------------------------------------------------------------------------- */
+
+@keyframes luxe-hero-entrance {
+  from {
+    opacity: 0;
+    transform: translateY(var(--luxe-translate-hero)) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Final CTA Entrance — Fade up + subtle scale
+   Used by: Final CTA panel (scroll-triggered)
+   -------------------------------------------------------------------------- */
+
+@keyframes luxe-fade-up-scale {
+  from {
+    opacity: 0;
+    transform: translateY(var(--luxe-translate-md)) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Scroll Indicator Bounce — Infinite subtle bounce
+   Used by: Hero scroll indicator (page load, 1.5s delay)
+   -------------------------------------------------------------------------- */
+
+@keyframes luxe-scroll-indicator-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(2px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Float — Slow decorative floating motion
+   Used by: Membership section decorative elements
+   -------------------------------------------------------------------------- */
+
+@keyframes luxe-float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-8px) rotate(2deg);
+  }
+  50% {
+    transform: translateY(0) rotate(0deg);
+  }
+  75% {
+    transform: translateY(8px) rotate(-2deg);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Float Alternate — Offset phase for second decorative element
+   -------------------------------------------------------------------------- */
+
+@keyframes luxe-float-alt {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(6px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(0) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-6px) rotate(1.5deg);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Tab Slide In — Horizontal slide for tab content transitions
+   Used by: Experience tabs, Destination tabs
+   -------------------------------------------------------------------------- */
+
+@keyframes luxe-tab-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes luxe-tab-slide-out {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+}
+
+
+/* ==========================================================================
+   SCROLL-TRIGGERED ANIMATION CLASSES
+   Elements start hidden and animate when .luxe-in-view is added
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Base: Elements waiting for scroll trigger
+   Apply [data-luxe-animate] or .luxe-animate-fade-up to elements
+   -------------------------------------------------------------------------- */
+
+[data-luxe-animate],
+.luxe-animate-fade-up {
+  opacity: 0;
+  transform: translateY(var(--luxe-translate-md));
+  will-change: opacity, transform;
+}
+
+/* Override translateY for specific distances */
+[data-luxe-animate="fade-up-sm"] {
+  transform: translateY(var(--luxe-translate-sm));
+}
+
+[data-luxe-animate="fade-up-lg"] {
+  transform: translateY(var(--luxe-translate-lg));
+}
+
+[data-luxe-animate="fade-up-scale"] {
+  transform: translateY(var(--luxe-translate-md)) scale(0.98);
+}
+
+[data-luxe-animate="fade-in"] {
+  transform: none;
+}
+
+/* --------------------------------------------------------------------------
+   Triggered State — Applied by Intersection Observer
+   -------------------------------------------------------------------------- */
+
+[data-luxe-animate].luxe-in-view,
+.luxe-animate-fade-up.luxe-in-view {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity var(--luxe-duration-medium) var(--luxe-ease-out),
+    transform var(--luxe-duration-medium) var(--luxe-ease-out);
+}
+
+[data-luxe-animate="fade-up-scale"].luxe-in-view {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition:
+    opacity var(--luxe-duration-slow) var(--luxe-ease-out),
+    transform var(--luxe-duration-slow) var(--luxe-ease-out);
+}
+
+[data-luxe-animate="fade-in"].luxe-in-view {
+  opacity: 1;
+  transition: opacity var(--luxe-duration-medium) var(--luxe-ease-out);
+}
+
+
+/* ==========================================================================
+   STAGGER DELAY CLASSES
+   Apply alongside .luxe-animate-fade-up or [data-luxe-animate]
+   ========================================================================== */
+
+.luxe-animate-stagger-1 { transition-delay: 0ms; }
+.luxe-animate-stagger-2 { transition-delay: 80ms; }
+.luxe-animate-stagger-3 { transition-delay: 160ms; }
+.luxe-animate-stagger-4 { transition-delay: 240ms; }
+.luxe-animate-stagger-5 { transition-delay: 320ms; }
+.luxe-animate-stagger-6 { transition-delay: 400ms; }
+
+/* Value props use 100ms stagger spacing */
+.luxe-stagger-100-1 { transition-delay: 0ms; }
+.luxe-stagger-100-2 { transition-delay: 100ms; }
+.luxe-stagger-100-3 { transition-delay: 200ms; }
+.luxe-stagger-100-4 { transition-delay: 300ms; }
+
+/* Custom delay via data attribute (handled by JS) */
+[data-luxe-delay] {
+  /* JS sets transition-delay inline via data-luxe-delay value */
+}
+
+
+/* ==========================================================================
+   SECTION-SPECIFIC ANIMATION CLASSES
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Hero Glass Panel — Page load entrance
+   -------------------------------------------------------------------------- */
+
+.luxe-hero-glass {
+  opacity: 0;
+  transform: translateY(var(--luxe-translate-hero)) scale(0.98);
+  animation: luxe-hero-entrance var(--luxe-duration-hero) var(--luxe-ease-out) 0.3s forwards;
+}
+
+/* --------------------------------------------------------------------------
+   Hero Scroll Indicator — Fade in + infinite bounce
+   -------------------------------------------------------------------------- */
+
+.luxe-scroll-indicator {
+  opacity: 0;
+  animation:
+    luxe-fade-in var(--luxe-duration-medium) var(--luxe-ease-out) 1.5s forwards,
+    luxe-scroll-indicator-bounce 2s var(--luxe-ease-in-out) 2.1s infinite;
+}
+
+/* --------------------------------------------------------------------------
+   Value Props — Scroll-triggered staggered fade up (0.7s duration)
+   -------------------------------------------------------------------------- */
+
+.luxe-value-card {
+  opacity: 0;
+  transform: translateY(var(--luxe-translate-md));
+  will-change: opacity, transform;
+}
+
+.luxe-value-card.luxe-in-view {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.7s var(--luxe-ease-out),
+    transform 0.7s var(--luxe-ease-out);
+}
+
+/* --------------------------------------------------------------------------
+   Hotel Cards — Scroll-triggered staggered fade up (0.6s, 80ms stagger)
+   -------------------------------------------------------------------------- */
+
+.luxe-hotel-card {
+  opacity: 0;
+  transform: translateY(var(--luxe-translate-sm));
+  will-change: opacity, transform;
+}
+
+.luxe-hotel-card.luxe-in-view {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity var(--luxe-duration-medium) var(--luxe-ease-out),
+    transform var(--luxe-duration-medium) var(--luxe-ease-out);
+}
+
+/* --------------------------------------------------------------------------
+   Amenity Cards — Scroll-triggered staggered reveal (0.6s)
+   -------------------------------------------------------------------------- */
+
+.luxe-amenity-card {
+  opacity: 0;
+  transform: translateY(var(--luxe-translate-sm));
+  will-change: opacity, transform;
+}
+
+.luxe-amenity-card.luxe-in-view {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity var(--luxe-duration-medium) var(--luxe-ease-out),
+    transform var(--luxe-duration-medium) var(--luxe-ease-out);
+}
+
+/* --------------------------------------------------------------------------
+   Membership Card — Scroll-triggered fade up (0.8s)
+   -------------------------------------------------------------------------- */
+
+.luxe-membership-card {
+  opacity: 0;
+  transform: translateY(var(--luxe-translate-lg));
+  will-change: opacity, transform;
+}
+
+.luxe-membership-card.luxe-in-view {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity var(--luxe-duration-slow) var(--luxe-ease-out),
+    transform var(--luxe-duration-slow) var(--luxe-ease-out);
+}
+
+/* --------------------------------------------------------------------------
+   Membership Decorative Elements — Infinite float
+   -------------------------------------------------------------------------- */
+
+.luxe-membership-decor {
+  animation: luxe-float 5s var(--luxe-ease-in-out) infinite;
+  will-change: transform;
+}
+
+.luxe-membership-decor-alt {
+  animation: luxe-float-alt 6s var(--luxe-ease-in-out) infinite;
+  will-change: transform;
+}
+
+/* --------------------------------------------------------------------------
+   Final CTA Panel — Scroll-triggered fade up + scale (0.8s)
+   -------------------------------------------------------------------------- */
+
+.luxe-final-cta {
+  opacity: 0;
+  transform: translateY(var(--luxe-translate-md)) scale(0.98);
+  will-change: opacity, transform;
+}
+
+.luxe-final-cta.luxe-in-view {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition:
+    opacity var(--luxe-duration-slow) var(--luxe-ease-out),
+    transform var(--luxe-duration-slow) var(--luxe-ease-out);
+}
+
+
+/* ==========================================================================
+   HOVER TRANSITIONS
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Hover Lift Small — 4px lift (amenity cards)
+   -------------------------------------------------------------------------- */
+
+.luxe-hover-lift-sm {
+  transition:
+    transform var(--luxe-duration-fast) ease,
+    box-shadow var(--luxe-duration-fast) ease;
+}
+
+.luxe-hover-lift-sm:hover {
+  transform: translateY(var(--luxe-lift-sm));
+  box-shadow: var(--luxe-shadow-card-hover);
+}
+
+/* --------------------------------------------------------------------------
+   Hover Lift Medium — 6px lift (hotel cards)
+   -------------------------------------------------------------------------- */
+
+.luxe-hover-lift-md {
+  transition:
+    transform var(--luxe-duration-normal) ease,
+    box-shadow var(--luxe-duration-normal) ease;
+}
+
+.luxe-hover-lift-md:hover {
+  transform: translateY(var(--luxe-lift-md));
+  box-shadow: var(--luxe-shadow-card-hover);
+}
+
+/* --------------------------------------------------------------------------
+   Hotel Card Hover — Full compound hover (lift + shadow + image zoom)
+   -------------------------------------------------------------------------- */
+
+.luxe-card-hover {
+  transition:
+    transform var(--luxe-duration-normal) ease,
+    box-shadow var(--luxe-duration-normal) ease;
+}
+
+.luxe-card-hover:hover {
+  transform: translateY(var(--luxe-lift-md));
+  box-shadow: var(--luxe-shadow-card-hover);
+}
+
+.luxe-card-hover .luxe-card-image {
+  transition: transform var(--luxe-duration-normal) ease;
+  will-change: transform;
+}
+
+.luxe-card-hover:hover .luxe-card-image {
+  transform: scale(1.02);
+}
+
+/* --------------------------------------------------------------------------
+   Amenity Card Hover — Lift + icon nudge
+   -------------------------------------------------------------------------- */
+
+.luxe-amenity-hover {
+  transition:
+    transform var(--luxe-duration-fast) ease,
+    box-shadow var(--luxe-duration-fast) ease;
+}
+
+.luxe-amenity-hover:hover {
+  transform: translateY(var(--luxe-lift-sm));
+  box-shadow: var(--luxe-shadow-card-hover);
+}
+
+.luxe-amenity-hover .luxe-amenity-icons {
+  transition: transform var(--luxe-duration-fast) ease;
+}
+
+.luxe-amenity-hover:hover .luxe-amenity-icons {
+  transform: translateY(-2px);
+}
+
+
+/* ==========================================================================
+   TAB TRANSITION CLASSES
+   Used by: Experience tabs, Destination tabs
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Tab Content Wrapper — Position for crossfade layering
+   -------------------------------------------------------------------------- */
+
+.luxe-tab-content-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+/* --------------------------------------------------------------------------
+   Tab Pane — Each tab's content
+   -------------------------------------------------------------------------- */
+
+.luxe-tab-pane {
+  opacity: 0;
+  transform: translateX(10px);
+  transition:
+    opacity 0.5s var(--luxe-ease-in-out),
+    transform 0.5s var(--luxe-ease-in-out);
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.luxe-tab-pane.luxe-tab-active {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+  position: relative;
+}
+
+/* Exiting tab slides left */
+.luxe-tab-pane.luxe-tab-exiting {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+
+/* ==========================================================================
+   TESTIMONIAL SLIDER CROSSFADE
+   ========================================================================== */
+
+.luxe-testimonial-slide {
+  opacity: 0;
+  transition: opacity var(--luxe-duration-medium) ease;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.luxe-testimonial-slide.luxe-slide-active {
+  opacity: 1;
+  position: relative;
+}
+
+
+/* ==========================================================================
+   NAVBAR SCROLL STATE
+   ========================================================================== */
+
+.luxe-navbar {
+  background-color: transparent;
+  border-bottom: 1px solid transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  transition:
+    background-color var(--luxe-duration-normal) ease,
+    border-color var(--luxe-duration-normal) ease,
+    box-shadow var(--luxe-duration-normal) ease,
+    backdrop-filter var(--luxe-duration-normal) ease,
+    -webkit-backdrop-filter var(--luxe-duration-normal) ease;
+}
+
+.luxe-navbar.luxe-navbar-scrolled {
+  background-color: rgba(255, 255, 255, 0.72);
+  border-bottom: 1px solid var(--color-border, #E8E4DE);
+  box-shadow: var(--luxe-shadow-navbar);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+
+/* ==========================================================================
+   NAVBAR LINK MICRO-INTERACTIONS
+   ========================================================================== */
+
+.luxe-nav-link {
+  position: relative;
+  transition: transform var(--luxe-duration-fast) ease;
+}
+
+.luxe-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  width: 0;
+  height: 1px;
+  background-color: currentColor;
+  transition: width var(--luxe-duration-normal) ease, left var(--luxe-duration-normal) ease;
+}
+
+.luxe-nav-link:hover {
+  transform: translateY(-1px);
+}
+
+.luxe-nav-link:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+
+/* ==========================================================================
+   UTILITY — WILL-CHANGE HINTS
+   Apply to elements that will animate, remove after animation completes
+   ========================================================================== */
+
+.luxe-will-animate {
+  will-change: opacity, transform;
+}
+
+.luxe-will-animate-shadow {
+  will-change: opacity, transform, box-shadow;
+}
+
+
+/* ==========================================================================
+   REDUCED MOTION — Accessibility
+   Disables transforms, keeps opacity-only transitions
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  /* --------------------------------------------------------------------------
+     Remove all keyframe animations
+     -------------------------------------------------------------------------- */
+
+  .luxe-hero-glass {
+    animation: luxe-fade-in 0.6s ease 0.3s forwards;
+    transform: none;
+  }
+
+  .luxe-scroll-indicator {
+    animation: luxe-fade-in 0.6s ease 1.5s forwards;
+  }
+
+  .luxe-membership-decor,
+  .luxe-membership-decor-alt {
+    animation: none;
+    transform: none;
+  }
+
+  /* --------------------------------------------------------------------------
+     Scroll-triggered elements: opacity only, no transforms
+     -------------------------------------------------------------------------- */
+
+  [data-luxe-animate],
+  .luxe-animate-fade-up,
+  .luxe-value-card,
+  .luxe-hotel-card,
+  .luxe-amenity-card,
+  .luxe-membership-card,
+  .luxe-final-cta {
+    transform: none;
+  }
+
+  [data-luxe-animate].luxe-in-view,
+  .luxe-animate-fade-up.luxe-in-view,
+  .luxe-value-card.luxe-in-view,
+  .luxe-hotel-card.luxe-in-view,
+  .luxe-amenity-card.luxe-in-view,
+  .luxe-membership-card.luxe-in-view,
+  .luxe-final-cta.luxe-in-view {
+    transition: opacity 0.4s ease;
+    transform: none;
+  }
+
+  [data-luxe-animate="fade-up-scale"].luxe-in-view {
+    transform: none;
+    transition: opacity 0.4s ease;
+  }
+
+  /* --------------------------------------------------------------------------
+     Hover effects: disable transforms, keep shadow transition
+     -------------------------------------------------------------------------- */
+
+  .luxe-hover-lift-sm:hover,
+  .luxe-hover-lift-md:hover,
+  .luxe-card-hover:hover,
+  .luxe-amenity-hover:hover {
+    transform: none;
+  }
+
+  .luxe-card-hover:hover .luxe-card-image {
+    transform: none;
+  }
+
+  .luxe-amenity-hover:hover .luxe-amenity-icons {
+    transform: none;
+  }
+
+  .luxe-nav-link:hover {
+    transform: none;
+  }
+
+  /* --------------------------------------------------------------------------
+     Tab transitions: opacity only, no slide
+     -------------------------------------------------------------------------- */
+
+  .luxe-tab-pane {
+    transform: none;
+    transition: opacity 0.3s ease;
+  }
+
+  .luxe-tab-pane.luxe-tab-active {
+    transform: none;
+  }
+
+  .luxe-tab-pane.luxe-tab-exiting {
+    transform: none;
+  }
+
+  /* --------------------------------------------------------------------------
+     Remove will-change hints (not needed without transforms)
+     -------------------------------------------------------------------------- */
+
+  .luxe-will-animate,
+  .luxe-will-animate-shadow {
+    will-change: auto;
+  }
+}

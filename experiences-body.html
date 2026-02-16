@@ -1,0 +1,209 @@
+<a href="#main-content" class="luxe-sr-only" style="position:absolute;top:-40px;left:0;background:var(--color-accent);color:#fff;padding:8px 16px;z-index:9999;transition:top 0.2s;" onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+  <!-- NAVBAR -->
+  <header class="luxe-navbar" role="banner">
+    <nav class="luxe-navbar__inner luxe-container" aria-label="Main navigation">
+      <a href="/" class="luxe-navbar__logo" aria-label="LUXE Home">LUXE</a>
+      <ul class="luxe-navbar__links" role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences" aria-current="page">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary">Plan a Journey</a>
+      <button class="luxe-navbar__hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="luxe-navbar__mobile-panel" aria-hidden="true">
+      <ul role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary" style="width:100%; text-align:center;">Plan a Journey</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="luxe-page-header">
+      <div class="luxe-container">
+        <nav aria-label="Breadcrumb"><p class="luxe-subtext"><a href="/" style="color: var(--color-accent);">Home</a> &rsaquo; Experiences</p></nav>
+        <h1 data-luxe-animate="fade-up">Signature Experiences</h1>
+        <p class="luxe-page-header__subtitle" data-luxe-animate="fade-up" data-luxe-delay="100">Extraordinary moments crafted to create lifelong memories, from private yacht charters to immersive cultural journeys.</p>
+      </div>
+    </section>
+
+    <section class="luxe-section" style="padding-top: 0;">
+      <div class="luxe-container">
+        <div class="luxe-filter-bar" fs-cmsfilter-element="filters" role="group" aria-label="Filter experiences by category">
+          <button class="luxe-chip is-active" fs-cmsfilter-field="category" fs-cmsfilter-type="all">All</button>
+          <button class="luxe-chip" fs-cmsfilter-field="category">Yacht</button>
+          <button class="luxe-chip" fs-cmsfilter-field="category">Wellness</button>
+          <button class="luxe-chip" fs-cmsfilter-field="category">Culinary</button>
+          <button class="luxe-chip" fs-cmsfilter-field="category">Adventure</button>
+          <button class="luxe-chip" fs-cmsfilter-field="category">Culture</button>
+        </div>
+
+        <h2 class="luxe-sr-only">Browse All Experiences</h2>
+        <div class="luxe-hub-grid" fs-cmsfilter-element="list">
+
+          <!-- Experience: Private Yacht Charter -->
+          <a href="/experiences/private-yacht-charter" class="luxe-experience-card" data-luxe-animate="fade-up" fs-cmsfilter-element="item">
+            <div class="luxe-experience-card__image">
+              <img src="https://images.unsplash.com/photo-1540946485063-a40da27545f8?w=800&q=80" alt="Luxury yacht sailing in crystal waters" loading="lazy">
+              <span class="luxe-chip luxe-experience-card__category" fs-cmsfilter-field="category">Yacht</span>
+            </div>
+            <div class="luxe-experience-card__body">
+              <h3 class="luxe-experience-card__name">Private Yacht Charter</h3>
+              <p class="luxe-experience-card__destination">Maldives</p>
+              <div class="luxe-experience-card__footer">
+                <p class="luxe-experience-card__price">From <strong>$5,000</strong></p>
+                <span class="luxe-experience-card__duration">3-7 days</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Experience: Spa & Wellness Retreat -->
+          <a href="/experiences/spa-wellness-retreat" class="luxe-experience-card" data-luxe-animate="fade-up" data-luxe-delay="100" fs-cmsfilter-element="item">
+            <div class="luxe-experience-card__image">
+              <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80" alt="Luxury spa wellness treatment" loading="lazy">
+              <span class="luxe-chip luxe-experience-card__category" fs-cmsfilter-field="category">Wellness</span>
+            </div>
+            <div class="luxe-experience-card__body">
+              <h3 class="luxe-experience-card__name">Spa &amp; Wellness Retreat</h3>
+              <p class="luxe-experience-card__destination">Swiss Alps</p>
+              <div class="luxe-experience-card__footer">
+                <p class="luxe-experience-card__price">From <strong>$2,200</strong></p>
+                <span class="luxe-experience-card__duration">5 days</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Experience: Private Chef Dining -->
+          <a href="/experiences/private-chef-dining" class="luxe-experience-card" data-luxe-animate="fade-up" data-luxe-delay="200" fs-cmsfilter-element="item">
+            <div class="luxe-experience-card__image">
+              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Private chef preparing gourmet meal" loading="lazy">
+              <span class="luxe-chip luxe-experience-card__category" fs-cmsfilter-field="category">Culinary</span>
+            </div>
+            <div class="luxe-experience-card__body">
+              <h3 class="luxe-experience-card__name">Private Chef Dining</h3>
+              <p class="luxe-experience-card__destination">Santorini</p>
+              <div class="luxe-experience-card__footer">
+                <p class="luxe-experience-card__price">From <strong>$800</strong></p>
+                <span class="luxe-experience-card__duration">1 evening</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Experience: Safari Game Drive -->
+          <a href="/experiences/luxury-safari" class="luxe-experience-card" data-luxe-animate="fade-up" fs-cmsfilter-element="item">
+            <div class="luxe-experience-card__image">
+              <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80" alt="Luxury safari game drive at sunset" loading="lazy">
+              <span class="luxe-chip luxe-experience-card__category" fs-cmsfilter-field="category">Adventure</span>
+            </div>
+            <div class="luxe-experience-card__body">
+              <h3 class="luxe-experience-card__name">Luxury Safari Game Drive</h3>
+              <p class="luxe-experience-card__destination">Serengeti</p>
+              <div class="luxe-experience-card__footer">
+                <p class="luxe-experience-card__price">From <strong>$3,500</strong></p>
+                <span class="luxe-experience-card__duration">5-7 days</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Experience: Cultural Immersion -->
+          <a href="/experiences/cultural-immersion-tokyo" class="luxe-experience-card" data-luxe-animate="fade-up" data-luxe-delay="100" fs-cmsfilter-element="item">
+            <div class="luxe-experience-card__image">
+              <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=80" alt="Japanese tea ceremony cultural experience" loading="lazy">
+              <span class="luxe-chip luxe-experience-card__category" fs-cmsfilter-field="category">Culture</span>
+            </div>
+            <div class="luxe-experience-card__body">
+              <h3 class="luxe-experience-card__name">Cultural Immersion Tokyo</h3>
+              <p class="luxe-experience-card__destination">Tokyo</p>
+              <div class="luxe-experience-card__footer">
+                <p class="luxe-experience-card__price">From <strong>$1,500</strong></p>
+                <span class="luxe-experience-card__duration">3 days</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Experience: Desert Glamping -->
+          <a href="/experiences/desert-glamping" class="luxe-experience-card" data-luxe-animate="fade-up" data-luxe-delay="200" fs-cmsfilter-element="item">
+            <div class="luxe-experience-card__image">
+              <img src="https://images.unsplash.com/photo-1542401886-65d6c61db217?w=800&q=80" alt="Luxury desert glamping under the stars" loading="lazy">
+              <span class="luxe-chip luxe-experience-card__category" fs-cmsfilter-field="category">Adventure</span>
+            </div>
+            <div class="luxe-experience-card__body">
+              <h3 class="luxe-experience-card__name">Desert Glamping</h3>
+              <p class="luxe-experience-card__destination">Sahara Desert</p>
+              <div class="luxe-experience-card__footer">
+                <p class="luxe-experience-card__price">From <strong>$2,800</strong></p>
+                <span class="luxe-experience-card__duration">2-3 nights</span>
+              </div>
+            </div>
+          </a>
+
+          <div class="luxe-empty-state" fs-cmsfilter-element="empty" style="display: none;">
+            <p>No experiences match this filter. <a fs-cmsfilter-element="reset">Show all experiences</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="luxe-bottom-cta" aria-label="Call to action">
+      <div class="luxe-container" data-luxe-animate="fade-up">
+        <h2>Create Your Perfect Experience</h2>
+        <p>Tell us what excites you and we'll craft something extraordinary.</p>
+        <a href="/contact?source=experiences_hub" class="luxe-btn luxe-btn-primary">Plan Your Journey</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="luxe-footer" role="contentinfo">
+    <div class="luxe-container">
+      <div class="luxe-footer__grid">
+        <div class="luxe-footer__col">
+          <a href="/" class="luxe-footer__logo">LUXE</a>
+          <p class="luxe-subtext">Curated luxury travel experiences crafted by world-class travel architects.</p>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Explore</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/destinations">Destinations</a></li>
+            <li><a href="/hotels">Hotels</a></li>
+            <li><a href="/experiences">Experiences</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Plans</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/plans/signature">Signature</a></li>
+            <li><a href="/plans/elite">Elite</a></li>
+            <li><a href="/plans/inner-circle">Inner Circle</a></li>
+            <li><a href="/membership">Membership</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Contact</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="mailto:hello@luxetravel.com">hello@luxetravel.com</a></li>
+            <li><a href="tel:+18001234567">+1 (800) 123-4567</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="luxe-footer__bottom">
+        <p>&copy; 2026 LUXE. All rights reserved.</p>
+        <div class="luxe-footer__bottom-links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  

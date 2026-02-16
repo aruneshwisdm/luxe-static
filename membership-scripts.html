@@ -1,0 +1,21 @@
+<script>
+    /* FAQ Accordion */
+    document.querySelectorAll('.luxe-faq-trigger').forEach(function(trigger) {
+      trigger.addEventListener('click', function() {
+        var item = this.closest('.luxe-faq-item');
+        var isOpen = item.classList.contains('is-open');
+
+        /* Close all items */
+        document.querySelectorAll('.luxe-faq-item').forEach(function(i) {
+          i.classList.remove('is-open');
+          i.querySelector('.luxe-faq-trigger').setAttribute('aria-expanded', 'false');
+        });
+
+        /* Toggle current item */
+        if (!isOpen) {
+          item.classList.add('is-open');
+          this.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+  </script>

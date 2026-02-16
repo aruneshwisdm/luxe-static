@@ -1,0 +1,367 @@
+<a href="#main-content" class="luxe-sr-only" style="position:absolute;top:-40px;left:0;background:var(--color-accent);color:#fff;padding:8px 16px;z-index:9999;transition:top 0.2s;" onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header class="luxe-navbar" role="banner">
+    <nav class="luxe-navbar__inner luxe-container" aria-label="Main navigation">
+      <a href="/" class="luxe-navbar__logo" aria-label="LUXE Home">LUXE</a>
+      <ul class="luxe-navbar__links" role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary">Plan a Journey</a>
+      <button class="luxe-navbar__hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="luxe-navbar__mobile-panel" aria-hidden="true">
+      <ul role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary" style="width:100%; text-align:center;">Plan a Journey</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         SECTION 1: HERO
+         CMS Bindings: {Plan Image}, {Plan Name}, {Tagline}, {Price}
+         ============================================================ -->
+    <section class="luxe-detail-hero" aria-label="Plan Hero">
+      <!-- CMS Binding: {Hero Image URL} -->
+      <div class="luxe-detail-hero__bg" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1920&q=80');"></div>
+      <div class="luxe-detail-hero__overlay"></div>
+      <div class="luxe-detail-hero__content">
+        <!-- CMS Binding: {Plan Badge} -->
+        <span class="luxe-badge luxe-badge--gold" style="margin-bottom: var(--space-4); display: inline-block;">Most Popular</span>
+        <!-- CMS Binding: {Plan Name} -->
+        <h1>Elite</h1>
+        <!-- CMS Binding: {Tagline} -->
+        <p class="luxe-detail-hero__tagline">Enhanced luxury with priority access and premium perks</p>
+        <!-- CMS Binding: {Price} -->
+        <div class="luxe-detail-hero__price-badge">
+          $15,000 <span>/ year</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: BREADCRUMB
+         CMS Binding: {Plan Name}
+         ============================================================ -->
+    <div class="luxe-container">
+      <nav class="luxe-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="luxe-breadcrumb__separator">/</span>
+        <a href="/plans">Plans</a>
+        <span class="luxe-breadcrumb__separator">/</span>
+        <!-- CMS Binding: {Plan Name} -->
+        <span class="luxe-breadcrumb__current">Elite</span>
+      </nav>
+    </div>
+
+    <!-- ============================================================
+         SECTION 3: INTRODUCTION
+         CMS Bindings: {Rich Text Description}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="About This Plan">
+      <div class="luxe-container">
+        <div class="luxe-intro" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow" style="margin-bottom: var(--space-4);">The Elite Experience</p>
+          <div class="luxe-intro__text">
+            <!-- CMS Binding: {Rich Text Description} -->
+            <p>The LUXE Elite plan is designed for the discerning traveler who demands more than ordinary luxury. With priority access to the world's most sought-after properties, complimentary upgrades, and a dedicated travel architect who knows your preferences intimately, Elite membership transforms every journey into an exceptional experience.</p>
+            <p>From the moment you join, your dedicated travel architect begins crafting a personalized travel profile based on your preferences, past experiences, and aspirations. This ensures that every recommendation, every reservation, and every detail is tailored specifically to you — not a one-size-fits-all package, but a truly bespoke travel service.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: FEATURES LIST
+         CMS Bindings: {Features Multi-Reference}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Plan Features">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">What's Included</p>
+          <!-- CMS Binding: {Plan Name} -->
+          <h2 class="luxe-h2">Elite Plan Features</h2>
+          <p class="luxe-subtext">Everything you need for extraordinary travel, and more</p>
+        </div>
+
+        <div class="luxe-features-section">
+          <ul class="luxe-features-list">
+
+            <!-- Feature 1 — CMS Binding: {Feature Name}, {Feature Description} -->
+            <li class="luxe-feature-item" data-luxe-animate="fade-up" data-luxe-delay="0">
+              <div class="luxe-feature-item__check">&#10003;</div>
+              <div class="luxe-feature-item__content">
+                <div class="luxe-feature-item__title">Dedicated Travel Architect</div>
+                <div class="luxe-feature-item__desc">A personal travel expert who knows your every preference</div>
+              </div>
+            </li>
+
+            <!-- Feature 2 -->
+            <li class="luxe-feature-item" data-luxe-animate="fade-up" data-luxe-delay="60">
+              <div class="luxe-feature-item__check">&#10003;</div>
+              <div class="luxe-feature-item__content">
+                <div class="luxe-feature-item__title">Priority Property Access</div>
+                <div class="luxe-feature-item__desc">First access to limited-availability luxury properties</div>
+              </div>
+            </li>
+
+            <!-- Feature 3 -->
+            <li class="luxe-feature-item" data-luxe-animate="fade-up" data-luxe-delay="120">
+              <div class="luxe-feature-item__check">&#10003;</div>
+              <div class="luxe-feature-item__content">
+                <div class="luxe-feature-item__title">Complimentary Room Upgrades</div>
+                <div class="luxe-feature-item__desc">Automatic upgrades at partner properties when available</div>
+              </div>
+            </li>
+
+            <!-- Feature 4 -->
+            <li class="luxe-feature-item" data-luxe-animate="fade-up" data-luxe-delay="180">
+              <div class="luxe-feature-item__check">&#10003;</div>
+              <div class="luxe-feature-item__content">
+                <div class="luxe-feature-item__title">VIP Amenities Package</div>
+                <div class="luxe-feature-item__desc">Welcome gifts, spa credits, and dining perks at every stay</div>
+              </div>
+            </li>
+
+            <!-- Feature 5 -->
+            <li class="luxe-feature-item" data-luxe-animate="fade-up" data-luxe-delay="240">
+              <div class="luxe-feature-item__check">&#10003;</div>
+              <div class="luxe-feature-item__content">
+                <div class="luxe-feature-item__title">24/7 Concierge Service</div>
+                <div class="luxe-feature-item__desc">Round-the-clock access to our elite concierge team</div>
+              </div>
+            </li>
+
+            <!-- Feature 6 -->
+            <li class="luxe-feature-item" data-luxe-animate="fade-up" data-luxe-delay="300">
+              <div class="luxe-feature-item__check">&#10003;</div>
+              <div class="luxe-feature-item__content">
+                <div class="luxe-feature-item__title">Airport VIP Transfers</div>
+                <div class="luxe-feature-item__desc">Luxury transfers and fast-track immigration assistance</div>
+              </div>
+            </li>
+
+            <!-- Feature 7 -->
+            <li class="luxe-feature-item" data-luxe-animate="fade-up" data-luxe-delay="360">
+              <div class="luxe-feature-item__check">&#10003;</div>
+              <div class="luxe-feature-item__content">
+                <div class="luxe-feature-item__title">Exclusive Experience Access</div>
+                <div class="luxe-feature-item__desc">Members-only curated experiences and private events</div>
+              </div>
+            </li>
+
+            <!-- Feature 8 -->
+            <li class="luxe-feature-item" data-luxe-animate="fade-up" data-luxe-delay="420">
+              <div class="luxe-feature-item__check">&#10003;</div>
+              <div class="luxe-feature-item__content">
+                <div class="luxe-feature-item__title">Travel Insurance Premium</div>
+                <div class="luxe-feature-item__desc">Comprehensive travel insurance included with every booking</div>
+              </div>
+            </li>
+
+            <!-- Feature 9 -->
+            <li class="luxe-feature-item" data-luxe-animate="fade-up" data-luxe-delay="480">
+              <div class="luxe-feature-item__check">&#10003;</div>
+              <div class="luxe-feature-item__content">
+                <div class="luxe-feature-item__title">Annual Travel Credit</div>
+                <div class="luxe-feature-item__desc">$2,000 credit applicable to any LUXE experience booking</div>
+              </div>
+            </li>
+
+            <!-- Feature 10 -->
+            <li class="luxe-feature-item" data-luxe-animate="fade-up" data-luxe-delay="540">
+              <div class="luxe-feature-item__check">&#10003;</div>
+              <div class="luxe-feature-item__content">
+                <div class="luxe-feature-item__title">Flexible Cancellation</div>
+                <div class="luxe-feature-item__desc">Generous cancellation policy with full refund options</div>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: FEATURED HOTELS
+         CMS Bindings: {Featured Hotels Multi-Reference}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Featured Hotels for This Plan">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">Handpicked Properties</p>
+          <h2 class="luxe-h2">Properties Available with This Plan</h2>
+          <p class="luxe-subtext">A selection of our finest hotels and resorts included in the Elite plan</p>
+        </div>
+
+        <div class="luxe-related-grid">
+
+          <!-- Hotel Card 1 — CMS Binding: {Featured Hotel Reference} -->
+          <a href="/hotels/soneva-fushi" class="luxe-detail-card" data-luxe-animate="fade-up" data-luxe-delay="0">
+            <div class="luxe-detail-card__image">
+              <!-- CMS Binding: {Hotel Thumbnail} -->
+              <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&q=80" alt="Soneva Fushi" loading="lazy">
+              <div class="luxe-detail-card__badges">
+                <!-- CMS Binding: {Hotel Badge} -->
+                <span class="luxe-badge luxe-badge--gold">Top Rated</span>
+              </div>
+            </div>
+            <div class="luxe-detail-card__body">
+              <!-- CMS Binding: {Hotel Name} -->
+              <h4 class="luxe-detail-card__name">Soneva Fushi</h4>
+              <!-- CMS Binding: {Hotel Destination} -->
+              <p class="luxe-detail-card__meta">Maldives</p>
+              <div class="luxe-detail-card__tags">
+                <span class="luxe-tag">Beach</span>
+                <span class="luxe-tag">Eco-Luxury</span>
+              </div>
+              <div class="luxe-detail-card__footer">
+                <!-- CMS Binding: {Price Per Night} -->
+                <span class="luxe-detail-card__price">$1,800 <span>/ night</span></span>
+                <!-- CMS Binding: {Star Rating} -->
+                <div class="luxe-detail-card__rating" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Hotel Card 2 -->
+          <a href="/hotels/the-chedi-andermatt" class="luxe-detail-card" data-luxe-animate="fade-up" data-luxe-delay="80">
+            <div class="luxe-detail-card__image">
+              <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80" alt="The Chedi Andermatt" loading="lazy">
+              <div class="luxe-detail-card__badges">
+                <span class="luxe-badge luxe-badge--dark">Exclusive</span>
+              </div>
+            </div>
+            <div class="luxe-detail-card__body">
+              <h4 class="luxe-detail-card__name">The Chedi Andermatt</h4>
+              <p class="luxe-detail-card__meta">Swiss Alps</p>
+              <div class="luxe-detail-card__tags">
+                <span class="luxe-tag">Alpine</span>
+                <span class="luxe-tag">Spa</span>
+              </div>
+              <div class="luxe-detail-card__footer">
+                <span class="luxe-detail-card__price">$850 <span>/ night</span></span>
+                <div class="luxe-detail-card__rating" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Hotel Card 3 -->
+          <a href="/hotels/aman-tokyo" class="luxe-detail-card" data-luxe-animate="fade-up" data-luxe-delay="160">
+            <div class="luxe-detail-card__image">
+              <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800&q=80" alt="Aman Tokyo" loading="lazy">
+              <div class="luxe-detail-card__badges">
+                <span class="luxe-badge luxe-badge--light">Editor's Pick</span>
+              </div>
+            </div>
+            <div class="luxe-detail-card__body">
+              <h4 class="luxe-detail-card__name">Aman Tokyo</h4>
+              <p class="luxe-detail-card__meta">Tokyo</p>
+              <div class="luxe-detail-card__tags">
+                <span class="luxe-tag">City</span>
+                <span class="luxe-tag">Boutique</span>
+              </div>
+              <div class="luxe-detail-card__footer">
+                <span class="luxe-detail-card__price">$950 <span>/ night</span></span>
+                <div class="luxe-detail-card__rating" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6: INLINE CTA
+         CMS Bindings: {Plan Name}, {Plan Slug}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Choose This Plan">
+      <div class="luxe-container">
+        <div class="luxe-inline-cta" data-luxe-animate="fade-up">
+          <!-- CMS Binding: {Plan Name} -->
+          <h3>Choose Elite</h3>
+          <p>Ready to elevate your travel? Speak with our team and start your Elite membership today.</p>
+          <!-- CMS Binding: {Plan Slug} in URL -->
+          <a href="/contact?source=plan_detail&plan=elite" class="luxe-btn luxe-btn-primary">Get Started</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7: BOTTOM CTA
+         ============================================================ -->
+    <section class="luxe-section luxe-section--flush luxe-bottom-cta" aria-label="Begin Your Journey">
+      <div class="luxe-bottom-cta__bg" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80');"></div>
+      <div class="luxe-bottom-cta__overlay"></div>
+      <div class="luxe-bottom-cta__panel" data-luxe-animate="fade-up-scale">
+        <h2>Begin Your Extraordinary Journey</h2>
+        <p class="luxe-subtext">Let our travel architects craft the perfect itinerary for you</p>
+        <a href="/contact?source=plan_detail_bottom_cta" class="luxe-btn luxe-btn-primary">Plan a Journey Today</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="luxe-footer" role="contentinfo">
+    <div class="luxe-container">
+      <div class="luxe-footer__grid">
+        <div class="luxe-footer__col">
+          <a href="/" class="luxe-footer__logo">LUXE</a>
+          <p class="luxe-subtext">Curated luxury travel experiences crafted by world-class travel architects.</p>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Explore</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/destinations">Destinations</a></li>
+            <li><a href="/hotels">Hotels</a></li>
+            <li><a href="/experiences">Experiences</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Plans</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/plans/signature">Signature</a></li>
+            <li><a href="/plans/elite">Elite</a></li>
+            <li><a href="/plans/inner-circle">Inner Circle</a></li>
+            <li><a href="/membership">Membership</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Contact</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="mailto:hello@luxetravel.com">hello@luxetravel.com</a></li>
+            <li><a href="tel:+18001234567">+1 (800) 123-4567</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="luxe-footer__bottom">
+        <p>&copy; 2026 LUXE. All rights reserved.</p>
+        <div class="luxe-footer__bottom-links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  

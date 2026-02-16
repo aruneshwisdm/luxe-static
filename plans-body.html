@@ -1,0 +1,243 @@
+<a href="#main-content" class="luxe-sr-only" style="position:absolute;top:-40px;left:0;background:var(--color-accent);color:#fff;padding:8px 16px;z-index:9999;transition:top 0.2s;" onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+  <!-- NAVBAR -->
+  <header class="luxe-navbar" role="banner">
+    <nav class="luxe-navbar__inner luxe-container" aria-label="Main navigation">
+      <a href="/" class="luxe-navbar__logo" aria-label="LUXE Home">LUXE</a>
+      <ul class="luxe-navbar__links" role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans" aria-current="page">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary">Plan a Journey</a>
+      <button class="luxe-navbar__hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="luxe-navbar__mobile-panel" aria-hidden="true">
+      <ul role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary" style="width:100%; text-align:center;">Plan a Journey</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- PAGE HEADER -->
+    <section class="luxe-page-header">
+      <div class="luxe-container">
+        <nav aria-label="Breadcrumb"><p class="luxe-subtext"><a href="/" style="color: var(--color-accent);">Home</a> &rsaquo; Plans</p></nav>
+        <h1 data-luxe-animate="fade-up">Travel Plans</h1>
+        <p class="luxe-page-header__subtitle" data-luxe-animate="fade-up" data-luxe-delay="100">Choose the tier that matches your travel aspirations</p>
+      </div>
+    </section>
+
+    <!-- PLAN COMPARISON CARDS -->
+    <section class="luxe-section" style="padding-top: 0;" aria-label="Plan pricing">
+      <div class="luxe-container">
+        <h2 class="luxe-sr-only">Choose Your Plan</h2>
+        <div class="luxe-plans-grid">
+
+          <!-- Signature Plan -->
+          <div class="luxe-plan-card" data-luxe-animate="fade-up">
+            <h3 class="luxe-plan-card__name">Signature</h3>
+            <p class="luxe-plan-card__price">From $2,500 / person</p>
+            <ul class="luxe-plan-card__features">
+              <li>Curated itinerary</li>
+              <li>Hotel booking</li>
+              <li>24/7 support</li>
+              <li>Airport transfers</li>
+            </ul>
+            <a href="/contact?source=plans&plan=signature" class="luxe-btn luxe-btn-secondary luxe-plan-card__cta">Choose Signature</a>
+          </div>
+
+          <!-- Elite Plan (Featured) -->
+          <div class="luxe-plan-card luxe-plan-card--featured" data-luxe-animate="fade-up" data-luxe-delay="100">
+            <span class="luxe-plan-card__badge">Most Popular</span>
+            <h3 class="luxe-plan-card__name">Elite</h3>
+            <p class="luxe-plan-card__price">From $5,000 / person</p>
+            <ul class="luxe-plan-card__features">
+              <li>Everything in Signature</li>
+              <li>Personal travel architect</li>
+              <li>Priority reservations</li>
+              <li>Spa &amp; dining credits</li>
+              <li>Exclusive excursions</li>
+            </ul>
+            <a href="/contact?source=plans&plan=elite" class="luxe-btn luxe-btn-primary luxe-plan-card__cta">Choose Elite</a>
+          </div>
+
+          <!-- Inner Circle Plan -->
+          <div class="luxe-plan-card" data-luxe-animate="fade-up" data-luxe-delay="200">
+            <h3 class="luxe-plan-card__name">Inner Circle</h3>
+            <p class="luxe-plan-card__price">From $10,000 / person</p>
+            <ul class="luxe-plan-card__features">
+              <li>Everything in Elite</li>
+              <li>Dedicated concierge</li>
+              <li>VIP airport lounge</li>
+              <li>Complimentary upgrades</li>
+              <li>Members-only events</li>
+            </ul>
+            <a href="/contact?source=plans&plan=inner-circle" class="luxe-btn luxe-btn-secondary luxe-plan-card__cta">Join Inner Circle</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE COMPARISON TABLE -->
+    <section class="luxe-section" aria-label="Feature comparison">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">Compare Plans</p>
+          <h2 class="luxe-h2">Detailed Feature Comparison</h2>
+        </div>
+
+        <div class="luxe-comparison" data-luxe-animate="fade-up" data-luxe-delay="100">
+          <table class="luxe-comparison-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Signature</th>
+                <th class="is-featured">Elite</th>
+                <th>Inner Circle</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Curated Itinerary</td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>Hotel Booking</td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>24/7 Support</td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>Airport Transfers</td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>Personal Travel Architect</td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>Priority Reservations</td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>Spa &amp; Dining Credits</td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>Exclusive Excursions</td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>Dedicated Concierge</td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>VIP Airport Lounge</td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>Complimentary Upgrades</td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+              <tr>
+                <td>Members-Only Events</td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-dash" aria-label="Not included">&mdash;</span></td>
+                <td><span class="luxe-check" aria-label="Included">&#10003;</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="luxe-bottom-cta" aria-label="Call to action">
+      <div class="luxe-container" data-luxe-animate="fade-up">
+        <h2>Not Sure Which Plan?</h2>
+        <p>Our travel architects will help you find the perfect tier for your next journey.</p>
+        <a href="/contact?source=plans_comparison" class="luxe-btn luxe-btn-primary">Speak to a Travel Architect</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="luxe-footer" role="contentinfo">
+    <div class="luxe-container">
+      <div class="luxe-footer__grid">
+        <div class="luxe-footer__col">
+          <a href="/" class="luxe-footer__logo">LUXE</a>
+          <p class="luxe-subtext">Curated luxury travel experiences crafted by world-class travel architects.</p>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Explore</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/destinations">Destinations</a></li>
+            <li><a href="/hotels">Hotels</a></li>
+            <li><a href="/experiences">Experiences</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Plans</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/plans/signature">Signature</a></li>
+            <li><a href="/plans/elite">Elite</a></li>
+            <li><a href="/plans/inner-circle">Inner Circle</a></li>
+            <li><a href="/membership">Membership</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Contact</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="mailto:hello@luxetravel.com">hello@luxetravel.com</a></li>
+            <li><a href="tel:+18001234567">+1 (800) 123-4567</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="luxe-footer__bottom">
+        <p>&copy; 2026 LUXE. All rights reserved.</p>
+        <div class="luxe-footer__bottom-links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  

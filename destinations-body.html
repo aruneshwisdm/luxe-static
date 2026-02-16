@@ -1,0 +1,208 @@
+<a href="#main-content" class="luxe-sr-only" style="position:absolute;top:-40px;left:0;background:var(--color-accent);color:#fff;padding:8px 16px;z-index:9999;transition:top 0.2s;" onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+  <!-- NAVBAR -->
+  <header class="luxe-navbar" role="banner">
+    <nav class="luxe-navbar__inner luxe-container" aria-label="Main navigation">
+      <a href="/" class="luxe-navbar__logo" aria-label="LUXE Home">LUXE</a>
+      <ul class="luxe-navbar__links" role="list">
+        <li><a href="/destinations" aria-current="page">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary">Plan a Journey</a>
+      <button class="luxe-navbar__hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="luxe-navbar__mobile-panel" aria-hidden="true">
+      <ul role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary" style="width:100%; text-align:center;">Plan a Journey</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- PAGE HEADER -->
+    <section class="luxe-page-header">
+      <div class="luxe-container">
+        <nav aria-label="Breadcrumb"><p class="luxe-subtext"><a href="/" style="color: var(--color-accent);">Home</a> &rsaquo; Destinations</p></nav>
+        <h1 data-luxe-animate="fade-up">Luxury Destinations</h1>
+        <p class="luxe-page-header__subtitle" data-luxe-animate="fade-up" data-luxe-delay="100">Explore extraordinary places handpicked by our travel architects, from secluded island paradises to vibrant cultural capitals.</p>
+      </div>
+    </section>
+
+    <!-- FILTER BAR (Finsweet CMS Filter compatible) -->
+    <section class="luxe-section" style="padding-top: 0;">
+      <div class="luxe-container">
+        <div class="luxe-filter-bar" fs-cmsfilter-element="filters" role="group" aria-label="Filter destinations by category">
+          <button class="luxe-chip is-active" fs-cmsfilter-field="category" fs-cmsfilter-type="all">All</button>
+          <button class="luxe-chip" fs-cmsfilter-field="category">Island</button>
+          <button class="luxe-chip" fs-cmsfilter-field="category">Alpine</button>
+          <button class="luxe-chip" fs-cmsfilter-field="category">City</button>
+          <button class="luxe-chip" fs-cmsfilter-field="category">Safari</button>
+          <button class="luxe-chip" fs-cmsfilter-field="category">Desert</button>
+        </div>
+
+        <!-- DESTINATION GRID (CMS Collection List) -->
+        <h2 class="luxe-sr-only">Browse All Destinations</h2>
+        <div class="luxe-hub-grid" fs-cmsfilter-element="list">
+
+          <!-- CMS Item: Maldives -->
+          <a href="/destinations/maldives" class="luxe-destination-card" data-luxe-animate="fade-up" fs-cmsfilter-element="item">
+            <div class="luxe-destination-card__image">
+              <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80" alt="Maldives overwater villas at sunset" loading="lazy">
+              <span class="luxe-chip luxe-destination-card__category" fs-cmsfilter-field="category">Island</span>
+            </div>
+            <div class="luxe-destination-card__body">
+              <h3 class="luxe-destination-card__name">Maldives</h3>
+              <p class="luxe-destination-card__tagline">Crystal waters, overwater villas, and timeless serenity</p>
+              <div class="luxe-destination-card__meta">
+                <p class="luxe-destination-card__price">From <strong>$2,500</strong> / person</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- CMS Item: Swiss Alps -->
+          <a href="/destinations/swiss-alps" class="luxe-destination-card" data-luxe-animate="fade-up" data-luxe-delay="100" fs-cmsfilter-element="item">
+            <div class="luxe-destination-card__image">
+              <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800&q=80" alt="Swiss Alps mountain scenery" loading="lazy">
+              <span class="luxe-chip luxe-destination-card__category" fs-cmsfilter-field="category">Alpine</span>
+            </div>
+            <div class="luxe-destination-card__body">
+              <h3 class="luxe-destination-card__name">Swiss Alps</h3>
+              <p class="luxe-destination-card__tagline">Majestic peaks, world-class chalets, and alpine elegance</p>
+              <div class="luxe-destination-card__meta">
+                <p class="luxe-destination-card__price">From <strong>$3,200</strong> / person</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- CMS Item: Santorini -->
+          <a href="/destinations/santorini" class="luxe-destination-card" data-luxe-animate="fade-up" data-luxe-delay="200" fs-cmsfilter-element="item">
+            <div class="luxe-destination-card__image">
+              <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&q=80" alt="Santorini white buildings overlooking the sea" loading="lazy">
+              <span class="luxe-chip luxe-destination-card__category" fs-cmsfilter-field="category">Island</span>
+            </div>
+            <div class="luxe-destination-card__body">
+              <h3 class="luxe-destination-card__name">Santorini</h3>
+              <p class="luxe-destination-card__tagline">Whitewashed beauty meets Aegean sunsets</p>
+              <div class="luxe-destination-card__meta">
+                <p class="luxe-destination-card__price">From <strong>$1,800</strong> / person</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- CMS Item: Serengeti -->
+          <a href="/destinations/serengeti" class="luxe-destination-card" data-luxe-animate="fade-up" fs-cmsfilter-element="item">
+            <div class="luxe-destination-card__image">
+              <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80" alt="Serengeti safari landscape at golden hour" loading="lazy">
+              <span class="luxe-chip luxe-destination-card__category" fs-cmsfilter-field="category">Safari</span>
+            </div>
+            <div class="luxe-destination-card__body">
+              <h3 class="luxe-destination-card__name">Serengeti</h3>
+              <p class="luxe-destination-card__tagline">Untamed wilderness and luxury safari lodges</p>
+              <div class="luxe-destination-card__meta">
+                <p class="luxe-destination-card__price">From <strong>$4,000</strong> / person</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- CMS Item: Dubai -->
+          <a href="/destinations/dubai" class="luxe-destination-card" data-luxe-animate="fade-up" data-luxe-delay="100" fs-cmsfilter-element="item">
+            <div class="luxe-destination-card__image">
+              <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80" alt="Dubai skyline at dusk" loading="lazy">
+              <span class="luxe-chip luxe-destination-card__category" fs-cmsfilter-field="category">City</span>
+            </div>
+            <div class="luxe-destination-card__body">
+              <h3 class="luxe-destination-card__name">Dubai</h3>
+              <p class="luxe-destination-card__tagline">Opulent city of superlatives and desert adventure</p>
+              <div class="luxe-destination-card__meta">
+                <p class="luxe-destination-card__price">From <strong>$2,800</strong> / person</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- CMS Item: Sahara Desert -->
+          <a href="/destinations/sahara" class="luxe-destination-card" data-luxe-animate="fade-up" data-luxe-delay="200" fs-cmsfilter-element="item">
+            <div class="luxe-destination-card__image">
+              <img src="https://images.unsplash.com/photo-1509023464722-18d996393ca8?w=800&q=80" alt="Sahara Desert dunes at sunset" loading="lazy">
+              <span class="luxe-chip luxe-destination-card__category" fs-cmsfilter-field="category">Desert</span>
+            </div>
+            <div class="luxe-destination-card__body">
+              <h3 class="luxe-destination-card__name">Sahara Desert</h3>
+              <p class="luxe-destination-card__tagline">Luxury camps under starlit desert skies</p>
+              <div class="luxe-destination-card__meta">
+                <p class="luxe-destination-card__price">From <strong>$3,500</strong> / person</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- Empty State -->
+          <div class="luxe-empty-state" fs-cmsfilter-element="empty" style="display: none;">
+            <p>No destinations match this filter. <a fs-cmsfilter-element="reset">Show all destinations</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="luxe-bottom-cta" aria-label="Call to action">
+      <div class="luxe-container" data-luxe-animate="fade-up">
+        <h2>Ready to Explore?</h2>
+        <p>Let our travel architects craft the perfect destination experience for you.</p>
+        <a href="/contact?source=destinations_hub" class="luxe-btn luxe-btn-primary">Plan Your Journey</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="luxe-footer" role="contentinfo">
+    <div class="luxe-container">
+      <div class="luxe-footer__grid">
+        <div class="luxe-footer__col">
+          <a href="/" class="luxe-footer__logo">LUXE</a>
+          <p class="luxe-subtext">Curated luxury travel experiences crafted by world-class travel architects.</p>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Explore</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/destinations">Destinations</a></li>
+            <li><a href="/hotels">Hotels</a></li>
+            <li><a href="/experiences">Experiences</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Plans</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/plans/signature">Signature</a></li>
+            <li><a href="/plans/elite">Elite</a></li>
+            <li><a href="/plans/inner-circle">Inner Circle</a></li>
+            <li><a href="/membership">Membership</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Contact</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="mailto:hello@luxetravel.com">hello@luxetravel.com</a></li>
+            <li><a href="tel:+18001234567">+1 (800) 123-4567</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="luxe-footer__bottom">
+        <p>&copy; 2026 LUXE. All rights reserved.</p>
+        <div class="luxe-footer__bottom-links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  

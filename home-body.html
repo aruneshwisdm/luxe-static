@@ -1,0 +1,923 @@
+<!-- Skip Link -->
+  <a href="#main-content" class="luxe-sr-only" style="position:absolute;top:-40px;left:0;background:var(--color-accent);color:#fff;padding:8px 16px;z-index:10000;transition:top 0.2s;" onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header class="luxe-navbar" role="banner">
+    <div class="luxe-container">
+      <div class="luxe-navbar__inner">
+        <a href="/" class="luxe-navbar__logo" aria-label="LUXE Home">LUXE</a>
+        <nav class="luxe-navbar__nav" aria-label="Main navigation">
+          <a href="/destinations" class="luxe-nav-link">Destinations</a>
+          <a href="/hotels" class="luxe-nav-link">Hotels</a>
+          <a href="/experiences" class="luxe-nav-link">Experiences</a>
+          <a href="/plans" class="luxe-nav-link">Plans</a>
+          <a href="/membership" class="luxe-nav-link">Membership</a>
+        </nav>
+        <div class="luxe-navbar__actions">
+          <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary luxe-btn--sm">Plan a Journey</a>
+        </div>
+        <button class="luxe-navbar__hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="luxe-navbar__mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+        <div class="luxe-navbar__mobile-nav">
+          <a href="/destinations" class="luxe-nav-link">Destinations</a>
+          <a href="/hotels" class="luxe-nav-link">Hotels</a>
+          <a href="/experiences" class="luxe-nav-link">Experiences</a>
+          <a href="/plans" class="luxe-nav-link">Plans</a>
+          <a href="/membership" class="luxe-nav-link">Membership</a>
+          <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary luxe-mt-4" style="text-align:center;">Plan a Journey</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         S1: HERO
+         ============================================================ -->
+    <section class="luxe-hero" aria-label="Hero">
+      <div class="luxe-hero__slides">
+        <div class="luxe-hero__slide" style="background-image: url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1920&q=80'); opacity:1;"></div>
+        <div class="luxe-hero__slide" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1920&q=80'); opacity:0;"></div>
+        <div class="luxe-hero__slide" style="background-image: url('https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1920&q=80'); opacity:0;"></div>
+      </div>
+      <div class="luxe-hero__overlay"></div>
+      <div class="luxe-hero__content luxe-glass luxe-hero-glass">
+        <p class="luxe-eyebrow">Luxury Travel Redefined</p>
+        <h1 class="luxe-h1">Curated Luxury Beyond Ordinary</h1>
+        <p class="luxe-hero__subtext">Bespoke journeys crafted by world-class travel architects</p>
+        <div class="luxe-hero__ctas">
+          <a href="/experiences" class="luxe-btn luxe-btn-primary luxe-btn--lg">Discover Experiences</a>
+          <a href="/destinations" class="luxe-btn luxe-btn-secondary luxe-btn--lg">Explore Destinations</a>
+        </div>
+      </div>
+      <div class="luxe-hero__scroll luxe-scroll-indicator" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="luxe-hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         S2: VALUE PROPOSITIONS
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Why Choose LUXE">
+      <div class="luxe-container">
+        <div class="luxe-grid luxe-grid--4">
+          <div class="luxe-value-card luxe-stagger-100-1" data-luxe-animate="fade-up">
+            <div class="luxe-value-card__icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h4 class="luxe-h4">Curated Planning</h4>
+            <p class="luxe-body-sm luxe-text-muted">Every detail designed around you, from first inquiry to final farewell.</p>
+          </div>
+          <div class="luxe-value-card luxe-stagger-100-2" data-luxe-animate="fade-up">
+            <div class="luxe-value-card__icon">
+              <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <h4 class="luxe-h4">Seamless Service</h4>
+            <p class="luxe-body-sm luxe-text-muted">White-glove coordination from start to finish, so you never lift a finger.</p>
+          </div>
+          <div class="luxe-value-card luxe-stagger-100-3" data-luxe-animate="fade-up">
+            <div class="luxe-value-card__icon">
+              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h4 class="luxe-h4">Trusted Partners</h4>
+            <p class="luxe-body-sm luxe-text-muted">Handpicked luxury properties worldwide, vetted for exceptional standards.</p>
+          </div>
+          <div class="luxe-value-card luxe-stagger-100-4" data-luxe-animate="fade-up">
+            <div class="luxe-value-card__icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <h4 class="luxe-h4">Premium Support</h4>
+            <p class="luxe-body-sm luxe-text-muted">24/7 dedicated concierge team ready to assist at every moment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         S3: FEATURED HOTELS & RESORTS
+         ============================================================ -->
+    <section class="luxe-section luxe-bg-surface" aria-label="Featured Hotels">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">Handpicked Properties</p>
+          <h2 class="luxe-h2">Featured Hotels &amp; Resorts</h2>
+          <p class="luxe-subtext">Exceptional stays curated by our travel architects across the world's most coveted destinations.</p>
+        </div>
+
+        <!-- Chip Filters (Finsweet CMS Filter) -->
+        <div class="luxe-chip-group" style="justify-content:center; margin-bottom:var(--space-8);" role="group" aria-label="Filter hotels by category" fs-cmsfilter-element="filters" data-luxe-animate="fade-up">
+          <button class="luxe-chip is-active" aria-pressed="true" fs-cmsfilter-field="category" fs-cmsfilter-type="all">All</button>
+          <button class="luxe-chip" aria-pressed="false" fs-cmsfilter-field="category">Beach</button>
+          <button class="luxe-chip" aria-pressed="false" fs-cmsfilter-field="category">Alpine</button>
+          <button class="luxe-chip" aria-pressed="false" fs-cmsfilter-field="category">City</button>
+          <button class="luxe-chip" aria-pressed="false" fs-cmsfilter-field="category">Safari</button>
+          <button class="luxe-chip" aria-pressed="false" fs-cmsfilter-field="category">Island</button>
+        </div>
+
+        <!-- CMS Collection List -->
+        <div class="luxe-grid luxe-grid--3" role="list" fs-cmsfilter-element="list">
+
+          <!-- Hotel 1: Four Seasons Maldives -->
+          <article class="luxe-card luxe-hotel-card luxe-card-hover luxe-animate-stagger-1" data-luxe-animate="fade-up" role="listitem">
+            <div class="luxe-hotel-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=800&h=600&fit=crop&q=80" alt="Four Seasons Maldives overwater bungalows at sunset" class="luxe-hotel-card__img luxe-card-image" loading="lazy" width="800" height="600">
+              <div class="luxe-hotel-card__badges"><span class="luxe-badge">Exclusive</span></div>
+              <button class="luxe-hotel-card__heart" aria-label="Save Four Seasons Maldives">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="luxe-hotel-card__body">
+              <h4 class="luxe-hotel-card__name">Four Seasons Maldives</h4>
+              <p class="luxe-hotel-card__destination">Maldives</p>
+              <div class="luxe-hotel-card__tags"><span class="luxe-tag">Beach</span><span class="luxe-tag">Spa</span><span class="luxe-tag">Adults Only</span></div>
+              <div class="luxe-hotel-card__row">
+                <span class="luxe-card__price">$1,200 <span>/ night</span></span>
+                <span class="luxe-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
+              <div class="luxe-hotel-card__footer">
+                <a href="/contact?source=featured_hotels&hotel=four-seasons-maldives&destination=maldives&plan=signature" class="luxe-btn luxe-btn-primary luxe-btn--sm">Inquire</a>
+              </div>
+            </div>
+            <span fs-cmsfilter-field="category" style="display:none;">Beach</span>
+          </article>
+
+          <!-- Hotel 2: The Chedi Andermatt -->
+          <article class="luxe-card luxe-hotel-card luxe-card-hover luxe-animate-stagger-2" data-luxe-animate="fade-up" role="listitem">
+            <div class="luxe-hotel-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&h=600&fit=crop&q=80" alt="The Chedi Andermatt with snow-capped Alps in background" class="luxe-hotel-card__img luxe-card-image" loading="lazy" width="800" height="600">
+              <div class="luxe-hotel-card__badges"><span class="luxe-badge">Top Rated</span></div>
+              <button class="luxe-hotel-card__heart" aria-label="Save The Chedi Andermatt">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="luxe-hotel-card__body">
+              <h4 class="luxe-hotel-card__name">The Chedi Andermatt</h4>
+              <p class="luxe-hotel-card__destination">Swiss Alps</p>
+              <div class="luxe-hotel-card__tags"><span class="luxe-tag">Alpine</span><span class="luxe-tag">Spa</span><span class="luxe-tag">Boutique</span></div>
+              <div class="luxe-hotel-card__row">
+                <span class="luxe-card__price">$850 <span>/ night</span></span>
+                <span class="luxe-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
+              <div class="luxe-hotel-card__footer">
+                <a href="/contact?source=featured_hotels&hotel=chedi-andermatt&destination=swiss-alps&plan=signature" class="luxe-btn luxe-btn-primary luxe-btn--sm">Inquire</a>
+              </div>
+            </div>
+            <span fs-cmsfilter-field="category" style="display:none;">Alpine</span>
+          </article>
+
+          <!-- Hotel 3: Aman Tokyo -->
+          <article class="luxe-card luxe-hotel-card luxe-card-hover luxe-animate-stagger-3" data-luxe-animate="fade-up" role="listitem">
+            <div class="luxe-hotel-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800&h=600&fit=crop&q=80" alt="Aman Tokyo minimalist luxury suite with city views" class="luxe-hotel-card__img luxe-card-image" loading="lazy" width="800" height="600">
+              <div class="luxe-hotel-card__badges"><span class="luxe-badge luxe-badge--light">Editor's Pick</span></div>
+              <button class="luxe-hotel-card__heart" aria-label="Save Aman Tokyo">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="luxe-hotel-card__body">
+              <h4 class="luxe-hotel-card__name">Aman Tokyo</h4>
+              <p class="luxe-hotel-card__destination">Tokyo, Japan</p>
+              <div class="luxe-hotel-card__tags"><span class="luxe-tag">City</span><span class="luxe-tag">Boutique</span><span class="luxe-tag">Eco</span></div>
+              <div class="luxe-hotel-card__row">
+                <span class="luxe-card__price">$950 <span>/ night</span></span>
+                <span class="luxe-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
+              <div class="luxe-hotel-card__footer">
+                <a href="/contact?source=featured_hotels&hotel=aman-tokyo&destination=tokyo&plan=signature" class="luxe-btn luxe-btn-primary luxe-btn--sm">Inquire</a>
+              </div>
+            </div>
+            <span fs-cmsfilter-field="category" style="display:none;">City</span>
+          </article>
+
+          <!-- Hotel 4: Singita Kruger -->
+          <article class="luxe-card luxe-hotel-card luxe-card-hover luxe-animate-stagger-4" data-luxe-animate="fade-up" role="listitem">
+            <div class="luxe-hotel-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=800&h=600&fit=crop&q=80" alt="Singita safari lodge overlooking the African savanna" class="luxe-hotel-card__img luxe-card-image" loading="lazy" width="800" height="600">
+              <div class="luxe-hotel-card__badges"><span class="luxe-badge">New</span></div>
+              <button class="luxe-hotel-card__heart" aria-label="Save Singita Kruger National Park">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="luxe-hotel-card__body">
+              <h4 class="luxe-hotel-card__name">Singita Kruger National Park</h4>
+              <p class="luxe-hotel-card__destination">South Africa</p>
+              <div class="luxe-hotel-card__tags"><span class="luxe-tag">Safari</span><span class="luxe-tag">Eco</span></div>
+              <div class="luxe-hotel-card__row">
+                <span class="luxe-card__price">$1,800 <span>/ night</span></span>
+                <span class="luxe-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
+              <div class="luxe-hotel-card__footer">
+                <a href="/contact?source=featured_hotels&hotel=singita-kruger&destination=south-africa&plan=signature" class="luxe-btn luxe-btn-primary luxe-btn--sm">Inquire</a>
+              </div>
+            </div>
+            <span fs-cmsfilter-field="category" style="display:none;">Safari</span>
+          </article>
+
+          <!-- Hotel 5: One&Only Reethi Rah -->
+          <article class="luxe-card luxe-hotel-card luxe-card-hover luxe-animate-stagger-5" data-luxe-animate="fade-up" role="listitem">
+            <div class="luxe-hotel-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&h=600&fit=crop&q=80" alt="One and Only Reethi Rah beachfront villa in the Maldives" class="luxe-hotel-card__img luxe-card-image" loading="lazy" width="800" height="600">
+              <div class="luxe-hotel-card__badges"><span class="luxe-badge">Top Rated</span></div>
+              <button class="luxe-hotel-card__heart" aria-label="Save One and Only Reethi Rah">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="luxe-hotel-card__body">
+              <h4 class="luxe-hotel-card__name">One&amp;Only Reethi Rah</h4>
+              <p class="luxe-hotel-card__destination">Maldives</p>
+              <div class="luxe-hotel-card__tags"><span class="luxe-tag">Island</span><span class="luxe-tag">Spa</span><span class="luxe-tag">Family</span></div>
+              <div class="luxe-hotel-card__row">
+                <span class="luxe-card__price">$1,500 <span>/ night</span></span>
+                <span class="luxe-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
+              <div class="luxe-hotel-card__footer">
+                <a href="/contact?source=featured_hotels&hotel=oneonly-reethi-rah&destination=maldives&plan=signature" class="luxe-btn luxe-btn-primary luxe-btn--sm">Inquire</a>
+              </div>
+            </div>
+            <span fs-cmsfilter-field="category" style="display:none;">Island</span>
+          </article>
+
+          <!-- Hotel 6: Rosewood Baha Mar -->
+          <article class="luxe-card luxe-hotel-card luxe-card-hover luxe-animate-stagger-6" data-luxe-animate="fade-up" role="listitem">
+            <div class="luxe-hotel-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop&q=80" alt="Rosewood Baha Mar luxury beachfront resort at dusk" class="luxe-hotel-card__img luxe-card-image" loading="lazy" width="800" height="600">
+              <div class="luxe-hotel-card__badges"><span class="luxe-badge luxe-badge--light">Editor's Pick</span></div>
+              <button class="luxe-hotel-card__heart" aria-label="Save Rosewood Baha Mar">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="luxe-hotel-card__body">
+              <h4 class="luxe-hotel-card__name">Rosewood Baha Mar</h4>
+              <p class="luxe-hotel-card__destination">Bahamas</p>
+              <div class="luxe-hotel-card__tags"><span class="luxe-tag">Beach</span><span class="luxe-tag">All-Inclusive</span></div>
+              <div class="luxe-hotel-card__row">
+                <span class="luxe-card__price">$1,100 <span>/ night</span></span>
+                <span class="luxe-stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              </div>
+              <div class="luxe-hotel-card__footer">
+                <a href="/contact?source=featured_hotels&hotel=rosewood-baha-mar&destination=bahamas&plan=signature" class="luxe-btn luxe-btn-primary luxe-btn--sm">Inquire</a>
+              </div>
+            </div>
+            <span fs-cmsfilter-field="category" style="display:none;">Beach</span>
+          </article>
+
+          <!-- Empty State -->
+          <div class="luxe-hotels__empty" fs-cmsfilter-element="empty">
+            <p class="luxe-body luxe-text-muted">No hotels match this filter.</p>
+            <button class="luxe-btn luxe-btn-secondary luxe-btn--sm luxe-mt-4" fs-cmsfilter-element="reset">Show All Hotels</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         S4: SIGNATURE EXPERIENCES
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Signature Experiences">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">Extraordinary Moments</p>
+          <h2 class="luxe-h2">Signature Experiences</h2>
+          <p class="luxe-subtext">Unforgettable moments designed exclusively for the discerning traveler.</p>
+        </div>
+
+        <div class="luxe-split luxe-split--60-40" data-luxe-animate="fade-up">
+          <!-- Left: Media Panes -->
+          <div class="luxe-tab-content-wrapper">
+            <div class="luxe-tab-pane luxe-tab-active" data-luxe-exp-tab="yacht">
+              <div class="luxe-split__media luxe-split__media--landscape">
+                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=900&h=675&fit=crop&q=80" alt="Luxury yacht charter sailing through crystal waters at sunset" loading="lazy" width="900" height="675">
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-exp-tab="wellness">
+              <div class="luxe-split__media luxe-split__media--landscape">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbec6d?w=900&h=675&fit=crop&q=80" alt="Alpine wellness retreat spa overlooking mountain peaks" loading="lazy" width="900" height="675">
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-exp-tab="culinary">
+              <div class="luxe-split__media luxe-split__media--landscape">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&h=675&fit=crop&q=80" alt="Omakase culinary experience with artfully plated dish" loading="lazy" width="900" height="675">
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-exp-tab="adventure">
+              <div class="luxe-split__media luxe-split__media--landscape">
+                <img src="https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?w=900&h=675&fit=crop&q=80" alt="Hot air balloon ride over scenic landscape at dawn" loading="lazy" width="900" height="675">
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-exp-tab="culture">
+              <div class="luxe-split__media luxe-split__media--landscape">
+                <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?w=900&h=675&fit=crop&q=80" alt="Private guided cultural tour through ancient temple" loading="lazy" width="900" height="675">
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Detail Panes -->
+          <div class="luxe-tab-content-wrapper">
+            <div class="luxe-tab-pane luxe-tab-active" data-luxe-exp-tab="yacht">
+              <div class="luxe-split__detail">
+                <p class="luxe-eyebrow luxe-mb-4">Yacht Charter</p>
+                <h3 class="luxe-h3">Sunset Yacht Charter</h3>
+                <p class="luxe-body-sm luxe-text-muted luxe-mt-4">Sail through crystal-clear waters aboard a private luxury yacht with a dedicated crew, gourmet dining, and curated island stops.</p>
+                <ul class="luxe-highlights">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Private crew and captain</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Gourmet onboard dining</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Snorkeling at hidden reefs</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Champagne sunset viewing</li>
+                </ul>
+                <a href="/contact?source=signature_experiences&experience=sunset-yacht-charter&destination=maldives" class="luxe-btn luxe-btn-primary luxe-mt-4">Book This Experience</a>
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-exp-tab="wellness">
+              <div class="luxe-split__detail">
+                <p class="luxe-eyebrow luxe-mb-4">Wellness</p>
+                <h3 class="luxe-h3">Alpine Wellness Retreat</h3>
+                <p class="luxe-body-sm luxe-text-muted luxe-mt-4">Rejuvenate mind and body at an exclusive alpine spa with thermal baths, meditation sessions, and holistic treatments.</p>
+                <ul class="luxe-highlights">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Thermal bath immersion</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Private yoga and meditation</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Organic alpine cuisine</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Mountain forest bathing</li>
+                </ul>
+                <a href="/contact?source=signature_experiences&experience=alpine-wellness&destination=swiss-alps" class="luxe-btn luxe-btn-primary luxe-mt-4">Book This Experience</a>
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-exp-tab="culinary">
+              <div class="luxe-split__detail">
+                <p class="luxe-eyebrow luxe-mb-4">Culinary</p>
+                <h3 class="luxe-h3">Omakase Culinary Journey</h3>
+                <p class="luxe-body-sm luxe-text-muted luxe-mt-4">Experience an intimate multi-course omakase prepared by a Michelin-starred chef at a hidden Tokyo counter.</p>
+                <ul class="luxe-highlights">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Michelin-starred chef</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> 12-course seasonal menu</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Sake pairing included</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Private translation service</li>
+                </ul>
+                <a href="/contact?source=signature_experiences&experience=omakase-culinary&destination=tokyo" class="luxe-btn luxe-btn-primary luxe-mt-4">Book This Experience</a>
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-exp-tab="adventure">
+              <div class="luxe-split__detail">
+                <p class="luxe-eyebrow luxe-mb-4">Adventure</p>
+                <h3 class="luxe-h3">Hot Air Balloon Safari</h3>
+                <p class="luxe-body-sm luxe-text-muted luxe-mt-4">Soar above the savanna at dawn in a private hot air balloon, followed by a champagne bush breakfast.</p>
+                <ul class="luxe-highlights">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Dawn aerial game viewing</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Champagne bush breakfast</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Professional wildlife guide</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Photography assistance</li>
+                </ul>
+                <a href="/contact?source=signature_experiences&experience=balloon-safari&destination=serengeti" class="luxe-btn luxe-btn-primary luxe-mt-4">Book This Experience</a>
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-exp-tab="culture">
+              <div class="luxe-split__detail">
+                <p class="luxe-eyebrow luxe-mb-4">Culture</p>
+                <h3 class="luxe-h3">Private Temple Discovery</h3>
+                <p class="luxe-body-sm luxe-text-muted luxe-mt-4">Explore ancient temples with a local historian, attend a private blessing ceremony, and discover artisan workshops.</p>
+                <ul class="luxe-highlights">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Expert local historian guide</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Private blessing ceremony</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Artisan workshop visit</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Traditional lunch included</li>
+                </ul>
+                <a href="/contact?source=signature_experiences&experience=temple-discovery&destination=bali" class="luxe-btn luxe-btn-primary luxe-mt-4">Book This Experience</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Icon Tabs -->
+        <div class="luxe-tab-row" role="tablist" aria-label="Experience categories" data-luxe-animate="fade-up">
+          <button class="luxe-tab-icon-btn is-active" role="tab" aria-selected="true" data-luxe-exp-target="yacht">
+            <svg viewBox="0 0 24 24"><path d="M2 20l.8-2.8A2 2 0 014.7 16h14.6a2 2 0 011.9 1.2L22 20"/><path d="M3 20h18"/><path d="M12 4v8"/><path d="M7 12l5-8 5 8"/></svg>
+            <span>Yacht</span>
+          </button>
+          <button class="luxe-tab-icon-btn" role="tab" aria-selected="false" data-luxe-exp-target="wellness">
+            <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            <span>Wellness</span>
+          </button>
+          <button class="luxe-tab-icon-btn" role="tab" aria-selected="false" data-luxe-exp-target="culinary">
+            <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            <span>Culinary</span>
+          </button>
+          <button class="luxe-tab-icon-btn" role="tab" aria-selected="false" data-luxe-exp-target="adventure">
+            <svg viewBox="0 0 24 24"><path d="M3 20h18L12 4z"/></svg>
+            <span>Adventure</span>
+          </button>
+          <button class="luxe-tab-icon-btn" role="tab" aria-selected="false" data-luxe-exp-target="culture">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            <span>Culture</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         S5: AMENITIES & SERVICES
+         ============================================================ -->
+    <section class="luxe-section luxe-bg-surface" aria-label="Amenities and Services">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">World-Class Amenities</p>
+          <h2 class="luxe-h2">Amenities &amp; Services</h2>
+          <p class="luxe-subtext">Every property in our collection delivers an unparalleled suite of luxury amenities.</p>
+        </div>
+
+        <div class="luxe-grid luxe-grid--6">
+          <div class="luxe-amenity-card luxe-amenity-hover luxe-animate-stagger-1" data-luxe-animate="fade-up">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbec6d?w=600&h=400&fit=crop&q=80" alt="Infinity pool overlooking the ocean" class="luxe-amenity-card__img" loading="lazy" width="600" height="400">
+            <div class="luxe-amenity-card__gradient"></div>
+            <div class="luxe-amenity-card__content">
+              <div class="luxe-amenity-card__label">Private Pool</div>
+              <div class="luxe-amenity-card__desc">Infinity pools with panoramic views</div>
+              <div class="luxe-amenity-icons">
+                <svg viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M2 12c1 3 4 6 10 6s9-3 10-6"/></svg>
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="luxe-amenity-card luxe-amenity-hover luxe-animate-stagger-2" data-luxe-animate="fade-up">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&h=400&fit=crop&q=80" alt="Luxury spa treatment room" class="luxe-amenity-card__img" loading="lazy" width="600" height="400">
+            <div class="luxe-amenity-card__gradient"></div>
+            <div class="luxe-amenity-card__content">
+              <div class="luxe-amenity-card__label">Spa &amp; Wellness</div>
+              <div class="luxe-amenity-card__desc">World-renowned wellness treatments</div>
+              <div class="luxe-amenity-icons">
+                <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="luxe-amenity-card luxe-amenity-hover luxe-animate-stagger-3" data-luxe-animate="fade-up">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop&q=80" alt="Fine dining plated dish" class="luxe-amenity-card__img" loading="lazy" width="600" height="400">
+            <div class="luxe-amenity-card__gradient"></div>
+            <div class="luxe-amenity-card__content">
+              <div class="luxe-amenity-card__label">Fine Dining</div>
+              <div class="luxe-amenity-card__desc">Michelin-caliber restaurants and private chefs</div>
+              <div class="luxe-amenity-icons">
+                <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/></svg>
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="luxe-amenity-card luxe-amenity-hover luxe-animate-stagger-4" data-luxe-animate="fade-up">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&h=400&fit=crop&q=80" alt="Private beach with white sand" class="luxe-amenity-card__img" loading="lazy" width="600" height="400">
+            <div class="luxe-amenity-card__gradient"></div>
+            <div class="luxe-amenity-card__content">
+              <div class="luxe-amenity-card__label">Butler Service</div>
+              <div class="luxe-amenity-card__desc">Dedicated personal butler 24/7</div>
+              <div class="luxe-amenity-icons">
+                <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="luxe-amenity-card luxe-amenity-hover luxe-animate-stagger-5" data-luxe-animate="fade-up">
+            <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=600&h=400&fit=crop&q=80" alt="Tropical water sports activities" class="luxe-amenity-card__img" loading="lazy" width="600" height="400">
+            <div class="luxe-amenity-card__gradient"></div>
+            <div class="luxe-amenity-card__content">
+              <div class="luxe-amenity-card__label">Water Sports</div>
+              <div class="luxe-amenity-card__desc">Diving, snorkeling, and sailing</div>
+              <div class="luxe-amenity-icons">
+                <svg viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M2 12c1 3 4 6 10 6s9-3 10-6"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="luxe-amenity-card luxe-amenity-hover luxe-animate-stagger-6" data-luxe-animate="fade-up">
+            <img src="https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?w=600&h=400&fit=crop&q=80" alt="Private luxury vehicle transfer" class="luxe-amenity-card__img" loading="lazy" width="600" height="400">
+            <div class="luxe-amenity-card__gradient"></div>
+            <div class="luxe-amenity-card__content">
+              <div class="luxe-amenity-card__label">Private Transfers</div>
+              <div class="luxe-amenity-card__desc">Helicopter, seaplane, and luxury vehicles</div>
+              <div class="luxe-amenity-icons">
+                <svg viewBox="0 0 24 24"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3s-3-1-4.5.5L13 7 4.8 5.2c-.2-.1-.5 0-.6.3L3.4 8c-.1.2 0 .5.2.6l5.4 3.6-2.2 2.2-2.8-.4c-.2 0-.4 0-.5.2l-1 1.6c-.1.2 0 .4.1.6l2.4 2 2 2.4c.2.2.4.2.6.1l1.6-1c.2-.1.2-.3.2-.5l-.4-2.8 2.2-2.2 3.6 5.4c.1.2.4.3.6.2l2.5-.8c.2-.1.3-.3.3-.6z"/></svg>
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         S6: DESTINATION INSPIRATIONS
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Destination Inspirations">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">Where to Next</p>
+          <h2 class="luxe-h2">Destination Inspirations</h2>
+          <p class="luxe-subtext">Let our curated destinations spark your next extraordinary escape.</p>
+        </div>
+
+        <div class="luxe-split luxe-split--55-45" data-luxe-animate="fade-up">
+          <!-- Left: Featured Destination Image -->
+          <div class="luxe-tab-content-wrapper">
+            <div class="luxe-tab-pane luxe-tab-active" data-luxe-dest-tab="island">
+              <div class="luxe-split__media luxe-split__media--portrait">
+                <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=900&h=1200&fit=crop&q=80" alt="Aerial view of Maldives island atolls and turquoise lagoon" loading="lazy" width="900" height="1200">
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-dest-tab="alpine">
+              <div class="luxe-split__media luxe-split__media--portrait">
+                <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=900&h=1200&fit=crop&q=80" alt="Swiss Alps panoramic mountain view" loading="lazy" width="900" height="1200">
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-dest-tab="city">
+              <div class="luxe-split__media luxe-split__media--portrait">
+                <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=900&h=1200&fit=crop&q=80" alt="Tokyo skyline at dusk" loading="lazy" width="900" height="1200">
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-dest-tab="safari">
+              <div class="luxe-split__media luxe-split__media--portrait">
+                <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=900&h=1200&fit=crop&q=80" alt="African savanna at golden hour" loading="lazy" width="900" height="1200">
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-dest-tab="desert">
+              <div class="luxe-split__media luxe-split__media--portrait">
+                <img src="https://images.unsplash.com/photo-1451337516015-6b6e9a44a8a3?w=900&h=1200&fit=crop&q=80" alt="Golden sand dunes in the Arabian desert" loading="lazy" width="900" height="1200">
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Destination Info -->
+          <div class="luxe-tab-content-wrapper">
+            <div class="luxe-tab-pane luxe-tab-active" data-luxe-dest-tab="island">
+              <div class="luxe-split__detail">
+                <p class="luxe-eyebrow luxe-mb-4">Island Paradise</p>
+                <h3 class="luxe-h3">Maldives</h3>
+                <ul class="luxe-highlights">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Overwater villas with glass floors</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Pristine coral reef snorkeling</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Sunset dolphin cruises</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Underwater dining experiences</li>
+                </ul>
+                <div class="luxe-detail-meta">
+                  <div class="luxe-detail-meta__item"><span class="luxe-detail-meta__label">Best Time</span><span class="luxe-detail-meta__value">Nov - Apr</span></div>
+                  <div class="luxe-detail-meta__item"><span class="luxe-detail-meta__label">Starting From</span><span class="luxe-detail-meta__value luxe-text-accent">$3,500</span></div>
+                </div>
+                <div class="luxe-detail-ctas">
+                  <a href="/destinations/maldives" class="luxe-btn luxe-btn-secondary luxe-btn--sm">View Destination</a>
+                  <a href="/contact?source=destination_inspirations&destination=maldives" class="luxe-btn luxe-btn-primary luxe-btn--sm">Plan This Trip</a>
+                </div>
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-dest-tab="alpine">
+              <div class="luxe-split__detail">
+                <p class="luxe-eyebrow luxe-mb-4">Alpine Escape</p>
+                <h3 class="luxe-h3">Swiss Alps</h3>
+                <ul class="luxe-highlights">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> World-class ski resorts</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Glacier Express rail journeys</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Luxury chalet retreats</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Alpine wellness spas</li>
+                </ul>
+                <div class="luxe-detail-meta">
+                  <div class="luxe-detail-meta__item"><span class="luxe-detail-meta__label">Best Time</span><span class="luxe-detail-meta__value">Dec - Mar</span></div>
+                  <div class="luxe-detail-meta__item"><span class="luxe-detail-meta__label">Starting From</span><span class="luxe-detail-meta__value luxe-text-accent">$2,800</span></div>
+                </div>
+                <div class="luxe-detail-ctas">
+                  <a href="/destinations/swiss-alps" class="luxe-btn luxe-btn-secondary luxe-btn--sm">View Destination</a>
+                  <a href="/contact?source=destination_inspirations&destination=swiss-alps" class="luxe-btn luxe-btn-primary luxe-btn--sm">Plan This Trip</a>
+                </div>
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-dest-tab="city">
+              <div class="luxe-split__detail">
+                <p class="luxe-eyebrow luxe-mb-4">City Discovery</p>
+                <h3 class="luxe-h3">Tokyo</h3>
+                <ul class="luxe-highlights">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Hidden omakase restaurants</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Private temple tours</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Boutique gallery crawls</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Traditional ryokan stays</li>
+                </ul>
+                <div class="luxe-detail-meta">
+                  <div class="luxe-detail-meta__item"><span class="luxe-detail-meta__label">Best Time</span><span class="luxe-detail-meta__value">Mar - May</span></div>
+                  <div class="luxe-detail-meta__item"><span class="luxe-detail-meta__label">Starting From</span><span class="luxe-detail-meta__value luxe-text-accent">$2,200</span></div>
+                </div>
+                <div class="luxe-detail-ctas">
+                  <a href="/destinations/tokyo" class="luxe-btn luxe-btn-secondary luxe-btn--sm">View Destination</a>
+                  <a href="/contact?source=destination_inspirations&destination=tokyo" class="luxe-btn luxe-btn-primary luxe-btn--sm">Plan This Trip</a>
+                </div>
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-dest-tab="safari">
+              <div class="luxe-split__detail">
+                <p class="luxe-eyebrow luxe-mb-4">Wildlife Safari</p>
+                <h3 class="luxe-h3">Serengeti</h3>
+                <ul class="luxe-highlights">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Big Five game drives</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Hot air balloon safaris</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Luxury tented camps</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Great Migration viewing</li>
+                </ul>
+                <div class="luxe-detail-meta">
+                  <div class="luxe-detail-meta__item"><span class="luxe-detail-meta__label">Best Time</span><span class="luxe-detail-meta__value">Jun - Oct</span></div>
+                  <div class="luxe-detail-meta__item"><span class="luxe-detail-meta__label">Starting From</span><span class="luxe-detail-meta__value luxe-text-accent">$4,200</span></div>
+                </div>
+                <div class="luxe-detail-ctas">
+                  <a href="/destinations/serengeti" class="luxe-btn luxe-btn-secondary luxe-btn--sm">View Destination</a>
+                  <a href="/contact?source=destination_inspirations&destination=serengeti" class="luxe-btn luxe-btn-primary luxe-btn--sm">Plan This Trip</a>
+                </div>
+              </div>
+            </div>
+            <div class="luxe-tab-pane" data-luxe-dest-tab="desert">
+              <div class="luxe-split__detail">
+                <p class="luxe-eyebrow luxe-mb-4">Desert Luxury</p>
+                <h3 class="luxe-h3">Arabian Desert</h3>
+                <ul class="luxe-highlights">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Exclusive desert camp under stars</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Falconry and camel treks</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Private dune bashing</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Bedouin-inspired fine dining</li>
+                </ul>
+                <div class="luxe-detail-meta">
+                  <div class="luxe-detail-meta__item"><span class="luxe-detail-meta__label">Best Time</span><span class="luxe-detail-meta__value">Oct - Apr</span></div>
+                  <div class="luxe-detail-meta__item"><span class="luxe-detail-meta__label">Starting From</span><span class="luxe-detail-meta__value luxe-text-accent">$3,000</span></div>
+                </div>
+                <div class="luxe-detail-ctas">
+                  <a href="/destinations/arabian-desert" class="luxe-btn luxe-btn-secondary luxe-btn--sm">View Destination</a>
+                  <a href="/contact?source=destination_inspirations&destination=arabian-desert" class="luxe-btn luxe-btn-primary luxe-btn--sm">Plan This Trip</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Category Tabs -->
+        <div class="luxe-tab-row" role="tablist" aria-label="Destination categories" data-luxe-animate="fade-up">
+          <button class="luxe-chip is-active" role="tab" aria-selected="true" aria-pressed="true" data-luxe-dest-target="island">Island</button>
+          <button class="luxe-chip" role="tab" aria-selected="false" aria-pressed="false" data-luxe-dest-target="alpine">Alpine</button>
+          <button class="luxe-chip" role="tab" aria-selected="false" aria-pressed="false" data-luxe-dest-target="city">City</button>
+          <button class="luxe-chip" role="tab" aria-selected="false" aria-pressed="false" data-luxe-dest-target="safari">Safari</button>
+          <button class="luxe-chip" role="tab" aria-selected="false" aria-pressed="false" data-luxe-dest-target="desert">Desert</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         S7: WHISPERED PRAISE (TESTIMONIALS)
+         ============================================================ -->
+    <section class="luxe-section luxe-section--accent-light" aria-label="Guest Testimonials">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">Guest Stories</p>
+          <h2 class="luxe-h2">Whispered Praise</h2>
+        </div>
+
+        <div class="luxe-testimonial-slider" data-luxe-animate="fade-up" aria-live="polite" aria-atomic="true">
+          <!-- Slide 1 -->
+          <div class="luxe-testimonial-slide luxe-slide-active">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=112&h=112&fit=crop&q=80" alt="Portrait of Eleanor Whitmore" class="luxe-testimonial-slide__avatar" loading="lazy" width="56" height="56">
+            <blockquote class="luxe-testimonial-slide__quote">From the moment we arrived, every detail was flawless. The overwater villa, the private chef dinner on the beach, the surprise sunset cruise -- it was beyond anything we imagined.</blockquote>
+            <p class="luxe-testimonial-slide__name">Eleanor Whitmore</p>
+            <p class="luxe-testimonial-slide__trip">Maldives &bull; Signature Plan &bull; 2025</p>
+            <div class="luxe-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="luxe-testimonial-slide">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=112&h=112&fit=crop&q=80" alt="Portrait of James Harrington" class="luxe-testimonial-slide__avatar" loading="lazy" width="56" height="56">
+            <blockquote class="luxe-testimonial-slide__quote">LUXE turned our anniversary trip into the most magical week of our lives. The Swiss Alps chalet, the private fondue experience, and the glacier hike were all perfect.</blockquote>
+            <p class="luxe-testimonial-slide__name">James Harrington</p>
+            <p class="luxe-testimonial-slide__trip">Swiss Alps &bull; Elite Plan &bull; 2025</p>
+            <div class="luxe-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="luxe-testimonial-slide">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=112&h=112&fit=crop&q=80" alt="Portrait of Sofia Nakamura" class="luxe-testimonial-slide__avatar" loading="lazy" width="56" height="56">
+            <blockquote class="luxe-testimonial-slide__quote">The concierge team anticipated our every need before we even thought of it. Tokyo felt like a completely different city through LUXE's curated lens. Absolutely transformative.</blockquote>
+            <p class="luxe-testimonial-slide__name">Sofia Nakamura</p>
+            <p class="luxe-testimonial-slide__trip">Tokyo &bull; Inner Circle &bull; 2024</p>
+            <div class="luxe-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+
+        <div class="luxe-slider-dots" role="group" aria-label="Testimonial pagination">
+          <button class="luxe-slider-dot is-active" aria-label="Show testimonial 1" data-slide="0"></button>
+          <button class="luxe-slider-dot" aria-label="Show testimonial 2" data-slide="1"></button>
+          <button class="luxe-slider-dot" aria-label="Show testimonial 3" data-slide="2"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         S8: INNER CIRCLE MEMBERSHIP
+         ============================================================ -->
+    <section class="luxe-section luxe-membership-section" aria-label="Inner Circle Membership">
+      <!-- Floating decorative elements -->
+      <div class="luxe-membership__decor luxe-membership__decor--1 luxe-membership-decor" aria-hidden="true">
+        <svg width="120" height="120" viewBox="0 0 120 120" fill="none"><circle cx="60" cy="60" r="58" stroke="#D4A853" stroke-width="1" opacity="0.5"/><circle cx="60" cy="60" r="40" stroke="#D4A853" stroke-width="1" opacity="0.3"/><circle cx="60" cy="60" r="20" stroke="#D4A853" stroke-width="1" opacity="0.15"/></svg>
+      </div>
+      <div class="luxe-membership__decor luxe-membership__decor--2 luxe-membership-decor-alt" aria-hidden="true">
+        <svg width="80" height="80" viewBox="0 0 80 80" fill="none"><path d="M10 40 L40 10 L70 40 L40 70 Z" stroke="#D4A853" stroke-width="1" opacity="0.4"/><path d="M25 40 L40 25 L55 40 L40 55 Z" stroke="#D4A853" stroke-width="1" opacity="0.25"/></svg>
+      </div>
+
+      <div class="luxe-container">
+        <div class="luxe-membership__wrapper">
+          <div class="luxe-membership__card-inner luxe-membership-card" data-luxe-animate="fade-up">
+            <div class="luxe-section-header luxe-mb-0">
+              <p class="luxe-eyebrow">Exclusive Access</p>
+              <h2 class="luxe-h2">The Inner Circle</h2>
+              <p class="luxe-subtext">Join our most exclusive membership tier and unlock priority access to the world's finest properties, dedicated concierge service, and members-only experiences.</p>
+            </div>
+            <ul class="luxe-membership__benefits">
+              <li><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Priority booking at 500+ luxury properties worldwide</li>
+              <li><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Dedicated 24/7 concierge with direct line access</li>
+              <li><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Complimentary upgrades, spa credits, and welcome amenities</li>
+            </ul>
+            <div class="luxe-membership__ctas">
+              <a href="/plans/inner-circle" class="luxe-btn luxe-btn-primary">Join Inner Circle</a>
+              <a href="/contact?source=membership&plan=inner-circle" class="luxe-btn luxe-btn-secondary">Speak to Concierge</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         S9: FINAL CTA
+         ============================================================ -->
+    <section class="luxe-section luxe-section--flush luxe-final-cta-section" aria-label="Plan Your Journey">
+      <div class="luxe-final-cta-section__bg" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80');"></div>
+      <div class="luxe-final-cta-section__overlay"></div>
+      <div class="luxe-final-cta-section__panel luxe-glass luxe-final-cta" data-luxe-animate="fade-up-scale">
+        <p class="luxe-eyebrow" style="color: var(--color-accent);">Your Journey Awaits</p>
+        <h2 class="luxe-h2">Begin Your Extraordinary Journey</h2>
+        <p class="luxe-body-lg luxe-text-muted luxe-mb-8">Let our travel architects craft a bespoke experience tailored to your every desire. Your dream journey is one conversation away.</p>
+        <a href="/contact?source=final_cta" class="luxe-btn luxe-btn-primary luxe-btn--lg">Plan a Journey Today</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="luxe-footer" role="contentinfo">
+    <div class="luxe-container">
+      <div class="luxe-footer__grid">
+        <div>
+          <p class="luxe-footer__brand-name">LUXE</p>
+          <p class="luxe-footer__brand-tagline">Curated luxury travel beyond ordinary. Bespoke journeys crafted by world-class travel architects.</p>
+        </div>
+        <div>
+          <p class="luxe-footer__col-title">Explore</p>
+          <ul class="luxe-footer__links">
+            <li><a href="/destinations">Destinations</a></li>
+            <li><a href="/hotels">Hotels</a></li>
+            <li><a href="/experiences">Experiences</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="luxe-footer__col-title">Plans</p>
+          <ul class="luxe-footer__links">
+            <li><a href="/plans/signature">Signature</a></li>
+            <li><a href="/plans/elite">Elite</a></li>
+            <li><a href="/plans/inner-circle">Inner Circle</a></li>
+            <li><a href="/membership">Membership</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="luxe-footer__col-title">Contact</p>
+          <p class="luxe-footer__contact-item"><a href="mailto:hello@luxetravel.com" style="color:inherit;text-decoration:none;">hello@luxetravel.com</a></p>
+          <p class="luxe-footer__contact-item"><a href="tel:+18005559893" style="color:inherit;text-decoration:none;">+1 (800) 555-LUXE</a></p>
+          <p class="luxe-footer__contact-item">New York, NY</p>
+          <div class="luxe-footer__social">
+            <a href="https://instagram.com" aria-label="Follow us on Instagram" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://facebook.com" aria-label="Follow us on Facebook" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://twitter.com" aria-label="Follow us on X" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M20 4l-6.768 6.768"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="luxe-footer__bottom">
+        <p class="luxe-footer__copyright">&copy; 2026 LUXE Travel. All rights reserved.</p>
+        <div class="luxe-footer__legal">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <!-- Tab Switching + Testimonial Slider + Mobile Menu -->
+  <script>
+  (function() {
+    'use strict';
+
+    /* ------------------------------------------------------------------
+       Generic Tab Switcher
+       ------------------------------------------------------------------ */
+    function initTabs(btnSelector, btnAttr, paneAttr) {
+      var buttons = document.querySelectorAll('[' + btnAttr + ']');
+      if (!buttons.length) return;
+
+      buttons.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var target = btn.getAttribute(btnAttr);
+
+          // Update button states
+          buttons.forEach(function(b) {
+            b.classList.remove('is-active');
+            b.setAttribute('aria-selected', 'false');
+            if (b.hasAttribute('aria-pressed')) b.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.add('is-active');
+          btn.setAttribute('aria-selected', 'true');
+          if (btn.hasAttribute('aria-pressed')) btn.setAttribute('aria-pressed', 'true');
+
+          // Switch panes
+          var panes = document.querySelectorAll('[' + paneAttr + ']');
+          panes.forEach(function(pane) {
+            if (pane.getAttribute(paneAttr) === target) {
+              pane.classList.remove('luxe-tab-exiting');
+              pane.classList.add('luxe-tab-active');
+            } else {
+              if (pane.classList.contains('luxe-tab-active')) {
+                pane.classList.add('luxe-tab-exiting');
+              }
+              pane.classList.remove('luxe-tab-active');
+              setTimeout(function() { pane.classList.remove('luxe-tab-exiting'); }, 500);
+            }
+          });
+        });
+      });
+    }
+
+    // Experience tabs
+    initTabs('[data-luxe-exp-target]', 'data-luxe-exp-target', 'data-luxe-exp-tab');
+
+    // Destination tabs
+    initTabs('[data-luxe-dest-target]', 'data-luxe-dest-target', 'data-luxe-dest-tab');
+
+    /* ------------------------------------------------------------------
+       Testimonial Slider
+       ------------------------------------------------------------------ */
+    var slides = document.querySelectorAll('.luxe-testimonial-slide');
+    var dots = document.querySelectorAll('.luxe-slider-dot');
+    var currentSlide = 0;
+    var autoTimer;
+
+    function showSlide(index) {
+      slides.forEach(function(s) { s.classList.remove('luxe-slide-active'); });
+      dots.forEach(function(d) { d.classList.remove('is-active'); });
+      if (slides[index]) slides[index].classList.add('luxe-slide-active');
+      if (dots[index]) dots[index].classList.add('is-active');
+      currentSlide = index;
+    }
+
+    function nextSlide() {
+      showSlide((currentSlide + 1) % slides.length);
+    }
+
+    if (slides.length > 1) {
+      dots.forEach(function(dot, i) {
+        dot.addEventListener('click', function() {
+          showSlide(i);
+          clearInterval(autoTimer);
+          autoTimer = setInterval(nextSlide, 6000);
+        });
+      });
+      autoTimer = setInterval(nextSlide, 6000);
+
+      // Pause on hover
+      var slider = document.querySelector('.luxe-testimonial-slider');
+      if (slider) {
+        slider.addEventListener('mouseenter', function() { clearInterval(autoTimer); });
+        slider.addEventListener('mouseleave', function() { autoTimer = setInterval(nextSlide, 6000); });
+      }
+    }
+
+    /* ------------------------------------------------------------------
+       Mobile Hamburger Toggle
+       ------------------------------------------------------------------ */
+    var hamburger = document.querySelector('.luxe-navbar__hamburger');
+    var mobileMenu = document.querySelector('.luxe-navbar__mobile-menu');
+    if (hamburger && mobileMenu) {
+      hamburger.addEventListener('click', function() {
+        var isOpen = mobileMenu.classList.toggle('is-open');
+        hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    }
+  })();
+  </script>

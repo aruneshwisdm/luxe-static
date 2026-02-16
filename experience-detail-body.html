@@ -1,0 +1,383 @@
+<a href="#main-content" class="luxe-sr-only" style="position:absolute;top:-40px;left:0;background:var(--color-accent);color:#fff;padding:8px 16px;z-index:9999;transition:top 0.2s;" onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header class="luxe-navbar" role="banner">
+    <nav class="luxe-navbar__inner luxe-container" aria-label="Main navigation">
+      <a href="/" class="luxe-navbar__logo" aria-label="LUXE Home">LUXE</a>
+      <ul class="luxe-navbar__links" role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary">Plan a Journey</a>
+      <button class="luxe-navbar__hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="luxe-navbar__mobile-panel" aria-hidden="true">
+      <ul role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary" style="width:100%; text-align:center;">Plan a Journey</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         SECTION 1: HERO
+         CMS Bindings: {Experience Image}, {Experience Name}, {Tagline}, {Category}
+         ============================================================ -->
+    <section class="luxe-detail-hero" aria-label="Experience Hero">
+      <!-- CMS Binding: {Hero Image URL} -->
+      <div class="luxe-detail-hero__bg" style="background-image: url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1920&q=80');"></div>
+      <div class="luxe-detail-hero__overlay"></div>
+      <div class="luxe-detail-hero__content">
+        <!-- CMS Binding: {Category} -->
+        <span class="luxe-badge luxe-badge--surface" style="margin-bottom: var(--space-4); display: inline-block;">Yacht</span>
+        <!-- CMS Binding: {Experience Name} -->
+        <h1>Private Yacht Charter</h1>
+        <!-- CMS Binding: {Tagline} -->
+        <p class="luxe-detail-hero__tagline">Sail through crystalline waters aboard a private luxury yacht</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: BREADCRUMB
+         CMS Binding: {Experience Name}
+         ============================================================ -->
+    <div class="luxe-container">
+      <nav class="luxe-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="luxe-breadcrumb__separator">/</span>
+        <a href="/experiences">Experiences</a>
+        <span class="luxe-breadcrumb__separator">/</span>
+        <!-- CMS Binding: {Experience Name} -->
+        <span class="luxe-breadcrumb__current">Private Yacht Charter</span>
+      </nav>
+    </div>
+
+    <!-- ============================================================
+         SECTION 3: MEDIA SECTION
+         CMS Bindings: {Featured Image or Video Embed URL}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Experience Media">
+      <div class="luxe-container">
+        <div class="luxe-media-section" data-luxe-animate="fade-up">
+          <!-- CMS Binding: {Featured Media Image} or {Video Embed} -->
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1600&q=80" alt="Private yacht charter in the Maldives" loading="lazy">
+          <!-- Optional: Video play overlay (show if video URL exists) -->
+          <!-- CMS Conditional: Show if {Video URL} is set -->
+          <div class="luxe-media-section__play" role="button" aria-label="Play video" tabindex="0">
+            <div class="luxe-media-section__play-icon">
+              <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: INTRODUCTION + QUICK FACTS SIDEBAR
+         CMS Bindings: {Rich Text Description}, {Duration}, {Starting Price}, {Category}, {Destination}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="About This Experience">
+      <div class="luxe-container">
+        <div class="luxe-content-sidebar">
+
+          <!-- Introduction (Rich Text) -->
+          <div data-luxe-animate="fade-up">
+            <div class="luxe-intro__text">
+              <!-- CMS Binding: {Rich Text Description} -->
+              <p>Set sail on an unforgettable voyage through the pristine waters of the Maldives aboard your own private luxury yacht. This exclusive charter experience offers the perfect blend of adventure and indulgence, with a dedicated crew attending to your every need as you explore hidden lagoons, uninhabited islands, and the most spectacular reefs in the Indian Ocean.</p>
+              <p>Your journey begins at sunset, when the Maldivian sky transforms into a canvas of gold, crimson, and violet. As you cruise through calm waters, your personal chef prepares a gourmet champagne dinner featuring fresh-caught seafood and premium ingredients sourced from around the world.</p>
+              <p>Whether you choose to snorkel at pristine reef sites, watch dolphins play in the bow waves, or simply recline on deck with a glass of vintage champagne, this experience promises moments that will stay with you forever.</p>
+            </div>
+          </div>
+
+          <!-- Quick Facts Sidebar -->
+          <aside class="luxe-sidebar-card" data-luxe-animate="fade-up" data-luxe-delay="100">
+            <h3 class="luxe-sidebar-card__heading">Experience Details</h3>
+
+            <div class="luxe-sidebar-card__item">
+              <span class="luxe-sidebar-card__label">Duration</span>
+              <!-- CMS Binding: {Duration} -->
+              <span class="luxe-sidebar-card__value">4 Hours</span>
+            </div>
+            <div class="luxe-sidebar-card__item">
+              <span class="luxe-sidebar-card__label">Starting Price</span>
+              <!-- CMS Binding: {Starting Price} -->
+              <span class="luxe-sidebar-card__value luxe-text-accent">From $2,500</span>
+            </div>
+            <div class="luxe-sidebar-card__item">
+              <span class="luxe-sidebar-card__label">Category</span>
+              <!-- CMS Binding: {Category} -->
+              <span class="luxe-sidebar-card__value">Yacht</span>
+            </div>
+            <div class="luxe-sidebar-card__item">
+              <span class="luxe-sidebar-card__label">Destination</span>
+              <!-- CMS Binding: {Destination Reference Name} -->
+              <span class="luxe-sidebar-card__value">Maldives</span>
+            </div>
+
+            <div style="margin-top: var(--space-6);">
+              <!-- CMS Binding: {Experience Slug} and {Destination Slug} in URL -->
+              <a href="/contact?source=experience_detail&experience=private-yacht-charter&destination=maldives" class="luxe-btn luxe-btn-primary" style="width: 100%; text-align: center;">Book This Experience</a>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: HIGHLIGHTS
+         CMS Bindings: {Highlights Multi-Reference or Rich Text}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Experience Highlights">
+      <div class="luxe-container">
+        <div class="luxe-highlights-section" data-luxe-animate="fade-up">
+          <h3>What's Included</h3>
+          <div class="luxe-highlights-grid">
+            <!-- CMS Binding: {Highlight 1} -->
+            <div class="luxe-highlight-item">
+              <div class="luxe-highlight-item__check">&#10003;</div>
+              <span class="luxe-highlight-item__text">Private captain and professional crew</span>
+            </div>
+            <!-- CMS Binding: {Highlight 2} -->
+            <div class="luxe-highlight-item">
+              <div class="luxe-highlight-item__check">&#10003;</div>
+              <span class="luxe-highlight-item__text">Gourmet champagne dinner on deck</span>
+            </div>
+            <!-- CMS Binding: {Highlight 3} -->
+            <div class="luxe-highlight-item">
+              <div class="luxe-highlight-item__check">&#10003;</div>
+              <span class="luxe-highlight-item__text">Snorkeling at pristine hidden reefs</span>
+            </div>
+            <!-- CMS Binding: {Highlight 4} -->
+            <div class="luxe-highlight-item">
+              <div class="luxe-highlight-item__check">&#10003;</div>
+              <span class="luxe-highlight-item__text">Dolphin watching at sunset</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6: GALLERY
+         CMS Bindings: {Gallery Images Multi-Reference}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Experience Gallery">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">Gallery</p>
+          <!-- CMS Binding: {Experience Name} -->
+          <h2 class="luxe-h2">Moments From the Charter</h2>
+        </div>
+
+        <div class="luxe-gallery-grid" data-luxe-animate="fade-up">
+          <!-- CMS Binding: {Gallery Image 1} -->
+          <div class="luxe-gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80" alt="Luxury yacht at anchor in the Maldives" loading="lazy">
+          </div>
+          <!-- CMS Binding: {Gallery Image 2} -->
+          <div class="luxe-gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=800&q=80" alt="Sunset dining on the yacht" loading="lazy">
+          </div>
+          <!-- CMS Binding: {Gallery Image 3} -->
+          <div class="luxe-gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80" alt="Snorkeling at a pristine reef" loading="lazy">
+          </div>
+          <!-- CMS Binding: {Gallery Image 4} -->
+          <div class="luxe-gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=800&q=80" alt="Crystal clear Maldives waters" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7: PARENT DESTINATION
+         CMS Bindings: {Destination Reference}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Destination">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">Destination</p>
+          <h2 class="luxe-h2">Where This Takes Place</h2>
+        </div>
+
+        <div class="luxe-parent-destination" data-luxe-animate="fade-up">
+          <div class="luxe-parent-destination__image">
+            <!-- CMS Binding: {Destination Hero Image} -->
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80" alt="Maldives" loading="lazy">
+          </div>
+          <div class="luxe-parent-destination__content">
+            <!-- CMS Binding: {Destination Category} -->
+            <p class="luxe-eyebrow" style="margin-bottom: var(--space-3);">Island</p>
+            <!-- CMS Binding: {Destination Name} -->
+            <h3 class="luxe-h3" style="margin-bottom: var(--space-3);">Maldives</h3>
+            <!-- CMS Binding: {Destination Short Description} -->
+            <p class="luxe-subtext" style="margin-bottom: var(--space-6);">Paradise found in the heart of the Indian Ocean. Pristine overwater villas, world-class diving, and unparalleled serenity.</p>
+            <!-- CMS Binding: {Destination Slug} -->
+            <a href="/destinations/maldives" class="luxe-btn luxe-btn-secondary">Explore Maldives</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8: SIMILAR EXPERIENCES
+         CMS Bindings: {Similar Experiences Multi-Reference} or filtered by same Destination/Category
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Similar Experiences">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">More to Discover</p>
+          <h2 class="luxe-h2">Similar Experiences</h2>
+        </div>
+
+        <div class="luxe-related-grid">
+
+          <!-- Experience Card 1 — CMS Binding: {Similar Experience Reference} -->
+          <a href="/experiences/underwater-dining" class="luxe-detail-card" data-luxe-animate="fade-up" data-luxe-delay="0">
+            <div class="luxe-detail-card__image">
+              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Underwater Dining" loading="lazy">
+              <div class="luxe-detail-card__badges">
+                <span class="luxe-badge">Culinary</span>
+              </div>
+            </div>
+            <div class="luxe-detail-card__body">
+              <h4 class="luxe-detail-card__name">Underwater Dining</h4>
+              <p class="luxe-detail-card__meta">Maldives &bull; 3 Hours</p>
+              <div class="luxe-detail-card__footer">
+                <span class="luxe-detail-card__price">From $800</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Experience Card 2 -->
+          <a href="/experiences/private-reef-snorkeling" class="luxe-detail-card" data-luxe-animate="fade-up" data-luxe-delay="80">
+            <div class="luxe-detail-card__image">
+              <img src="https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80" alt="Private Reef Snorkeling" loading="lazy">
+              <div class="luxe-detail-card__badges">
+                <span class="luxe-badge">Adventure</span>
+              </div>
+            </div>
+            <div class="luxe-detail-card__body">
+              <h4 class="luxe-detail-card__name">Private Reef Snorkeling</h4>
+              <p class="luxe-detail-card__meta">Maldives &bull; 2 Hours</p>
+              <div class="luxe-detail-card__footer">
+                <span class="luxe-detail-card__price">From $350</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Experience Card 3 -->
+          <a href="/experiences/spa-overwater-retreat" class="luxe-detail-card" data-luxe-animate="fade-up" data-luxe-delay="160">
+            <div class="luxe-detail-card__image">
+              <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80" alt="Spa Overwater Retreat" loading="lazy">
+              <div class="luxe-detail-card__badges">
+                <span class="luxe-badge">Wellness</span>
+              </div>
+            </div>
+            <div class="luxe-detail-card__body">
+              <h4 class="luxe-detail-card__name">Spa Overwater Retreat</h4>
+              <p class="luxe-detail-card__meta">Maldives &bull; 5 Hours</p>
+              <div class="luxe-detail-card__footer">
+                <span class="luxe-detail-card__price">From $1,200</span>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 9: INLINE CTA
+         CMS Bindings: {Experience Name}, {Experience Slug}, {Destination Slug}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Book This Experience">
+      <div class="luxe-container">
+        <div class="luxe-inline-cta" data-luxe-animate="fade-up">
+          <!-- CMS Binding: {Experience Name} -->
+          <h3>Book Private Yacht Charter</h3>
+          <p>Secure your exclusive charter and create memories that last a lifetime.</p>
+          <!-- CMS Binding: {Experience Slug} and {Destination Slug} in URL -->
+          <a href="/contact?source=experience_detail&experience=private-yacht-charter&destination=maldives" class="luxe-btn luxe-btn-primary">Reserve Your Experience</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 10: BOTTOM CTA
+         ============================================================ -->
+    <section class="luxe-section luxe-section--flush luxe-bottom-cta" aria-label="Begin Your Journey">
+      <div class="luxe-bottom-cta__bg" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80');"></div>
+      <div class="luxe-bottom-cta__overlay"></div>
+      <div class="luxe-bottom-cta__panel" data-luxe-animate="fade-up-scale">
+        <h2>Begin Your Extraordinary Journey</h2>
+        <p class="luxe-subtext">Let our travel architects craft the perfect itinerary for you</p>
+        <a href="/contact?source=experience_detail_bottom_cta" class="luxe-btn luxe-btn-primary">Plan a Journey Today</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="luxe-footer" role="contentinfo">
+    <div class="luxe-container">
+      <div class="luxe-footer__grid">
+        <div class="luxe-footer__col">
+          <a href="/" class="luxe-footer__logo">LUXE</a>
+          <p class="luxe-subtext">Curated luxury travel experiences crafted by world-class travel architects.</p>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Explore</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/destinations">Destinations</a></li>
+            <li><a href="/hotels">Hotels</a></li>
+            <li><a href="/experiences">Experiences</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Plans</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/plans/signature">Signature</a></li>
+            <li><a href="/plans/elite">Elite</a></li>
+            <li><a href="/plans/inner-circle">Inner Circle</a></li>
+            <li><a href="/membership">Membership</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Contact</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="mailto:hello@luxetravel.com">hello@luxetravel.com</a></li>
+            <li><a href="tel:+18001234567">+1 (800) 123-4567</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="luxe-footer__bottom">
+        <p>&copy; 2026 LUXE. All rights reserved.</p>
+        <div class="luxe-footer__bottom-links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  

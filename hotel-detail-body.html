@@ -1,0 +1,444 @@
+<a href="#main-content" class="luxe-sr-only" style="position:absolute;top:-40px;left:0;background:var(--color-accent);color:#fff;padding:8px 16px;z-index:9999;transition:top 0.2s;" onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header class="luxe-navbar" role="banner">
+    <nav class="luxe-navbar__inner luxe-container" aria-label="Main navigation">
+      <a href="/" class="luxe-navbar__logo" aria-label="LUXE Home">LUXE</a>
+      <ul class="luxe-navbar__links" role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary">Plan a Journey</a>
+      <button class="luxe-navbar__hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="luxe-navbar__mobile-panel" aria-hidden="true">
+      <ul role="list">
+        <li><a href="/destinations">Destinations</a></li>
+        <li><a href="/hotels">Hotels</a></li>
+        <li><a href="/experiences">Experiences</a></li>
+        <li><a href="/plans">Plans</a></li>
+        <li><a href="/membership">Membership</a></li>
+      </ul>
+      <a href="/contact?source=navbar" class="luxe-btn luxe-btn-primary" style="width:100%; text-align:center;">Plan a Journey</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         SECTION 1: HERO
+         CMS Bindings: {Hotel Image}, {Hotel Name}, {Tagline}, {Badges}, {Star Rating}
+         ============================================================ -->
+    <section class="luxe-detail-hero" aria-label="Hotel Hero">
+      <!-- CMS Binding: {Hero Image URL} -->
+      <div class="luxe-detail-hero__bg" style="background-image: url('https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1920&q=80');"></div>
+      <div class="luxe-detail-hero__overlay"></div>
+      <div class="luxe-detail-hero__content">
+        <!-- CMS Binding: {Badges Multi-Reference} -->
+        <div class="luxe-detail-hero__badges">
+          <span class="luxe-badge luxe-badge--gold">Top Rated</span>
+          <span class="luxe-badge luxe-badge--surface">Eco-Luxury</span>
+        </div>
+        <!-- CMS Binding: {Hotel Name} -->
+        <h1>Soneva Fushi</h1>
+        <!-- CMS Binding: {Tagline} -->
+        <p class="luxe-detail-hero__tagline">Where barefoot luxury meets pristine nature</p>
+        <!-- CMS Binding: {Star Rating} -->
+        <div class="luxe-detail-hero__rating" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: BREADCRUMB
+         CMS Binding: {Hotel Name}
+         ============================================================ -->
+    <div class="luxe-container">
+      <nav class="luxe-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="luxe-breadcrumb__separator">/</span>
+        <a href="/hotels">Hotels</a>
+        <span class="luxe-breadcrumb__separator">/</span>
+        <!-- CMS Binding: {Hotel Name} -->
+        <span class="luxe-breadcrumb__current">Soneva Fushi</span>
+      </nav>
+    </div>
+
+    <!-- ============================================================
+         SECTION 3: INTRODUCTION + QUICK FACTS SIDEBAR
+         CMS Bindings: {Rich Text Description}, {Price/Night}, {Category}, {Destination}, {Tags}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="About This Hotel">
+      <div class="luxe-container">
+        <div class="luxe-content-sidebar">
+
+          <!-- Introduction (Rich Text) -->
+          <div data-luxe-animate="fade-up">
+            <div class="luxe-intro__text">
+              <!-- CMS Binding: {Rich Text Description} -->
+              <p>Soneva Fushi is a pioneering eco-luxury resort nestled in the heart of the Maldives' Baa Atoll, a UNESCO Biosphere Reserve. Since its founding in 1995, it has redefined what it means to experience barefoot luxury, offering a seamless blend of environmental consciousness and uncompromising indulgence.</p>
+              <p>Spread across a lush, jungle-covered island, the resort features spacious villas that range from intimate retreats to sprawling nine-bedroom residences. Each villa offers direct beach access, private pools, and open-air bathrooms that blur the line between indoor and outdoor living.</p>
+              <p>The resort's commitment to sustainability is evident in every detail, from its organic gardens and glass studio to its innovative waste-to-wealth center. Yet none of this comes at the expense of luxury — with multiple world-class restaurants, an observatory, a chocolate room, and a cinema under the stars, Soneva Fushi delivers experiences that are both meaningful and extraordinary.</p>
+            </div>
+          </div>
+
+          <!-- Quick Facts Sidebar -->
+          <aside class="luxe-sidebar-card" data-luxe-animate="fade-up" data-luxe-delay="100">
+            <h3 class="luxe-sidebar-card__heading">Quick Facts</h3>
+
+            <div class="luxe-sidebar-card__item">
+              <span class="luxe-sidebar-card__label">Price / Night</span>
+              <!-- CMS Binding: {Price Per Night} -->
+              <span class="luxe-sidebar-card__value luxe-text-accent">From $1,800</span>
+            </div>
+            <div class="luxe-sidebar-card__item">
+              <span class="luxe-sidebar-card__label">Category</span>
+              <!-- CMS Binding: {Category} -->
+              <span class="luxe-sidebar-card__value">Beach Resort</span>
+            </div>
+            <div class="luxe-sidebar-card__item">
+              <span class="luxe-sidebar-card__label">Destination</span>
+              <!-- CMS Binding: {Destination Reference Name} -->
+              <span class="luxe-sidebar-card__value">Maldives</span>
+            </div>
+            <div class="luxe-sidebar-card__item">
+              <span class="luxe-sidebar-card__label">Star Rating</span>
+              <!-- CMS Binding: {Star Rating} -->
+              <span class="luxe-sidebar-card__value" style="color: #D4A853;">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+
+            <div class="luxe-sidebar-card__divider"></div>
+
+            <h4 style="font-size: var(--font-size-body-sm); font-weight: 600; color: var(--color-text); margin-bottom: var(--space-3);">Tags</h4>
+            <!-- CMS Binding: {Tags Multi-Reference} -->
+            <div class="luxe-sidebar-card__tags">
+              <span class="luxe-tag">Beach</span>
+              <span class="luxe-tag">Spa</span>
+              <span class="luxe-tag">Eco-Luxury</span>
+              <span class="luxe-tag">Family</span>
+              <span class="luxe-tag">Diving</span>
+            </div>
+
+            <div style="margin-top: var(--space-6);">
+              <!-- CMS Binding: {Hotel Slug} and {Destination Slug} in URL -->
+              <a href="/contact?source=hotel_detail&hotel=soneva-fushi&destination=maldives" class="luxe-btn luxe-btn-primary" style="width: 100%; text-align: center;">Inquire Now</a>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: AMENITIES
+         CMS Bindings: {Amenities Multi-Reference}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Hotel Amenities">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">World-Class Amenities</p>
+          <h2 class="luxe-h2">What Awaits You</h2>
+        </div>
+
+        <div class="luxe-amenities-icon-grid">
+
+          <!-- Amenity 1 — CMS Binding: {Amenity Name}, {Amenity Description}, {Amenity Icon} -->
+          <div class="luxe-amenity-item" data-luxe-animate="fade-up" data-luxe-delay="0">
+            <div class="luxe-amenity-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <div>
+              <div class="luxe-amenity-item__label">Private Pool</div>
+              <div class="luxe-amenity-item__desc">Infinity pool in every villa</div>
+            </div>
+          </div>
+
+          <!-- Amenity 2 -->
+          <div class="luxe-amenity-item" data-luxe-animate="fade-up" data-luxe-delay="80">
+            <div class="luxe-amenity-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <div>
+              <div class="luxe-amenity-item__label">Luxury Spa</div>
+              <div class="luxe-amenity-item__desc">Traditional & modern treatments</div>
+            </div>
+          </div>
+
+          <!-- Amenity 3 -->
+          <div class="luxe-amenity-item" data-luxe-animate="fade-up" data-luxe-delay="160">
+            <div class="luxe-amenity-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8zM6 1v3M10 1v3M14 1v3"/></svg>
+            </div>
+            <div>
+              <div class="luxe-amenity-item__label">Fine Dining</div>
+              <div class="luxe-amenity-item__desc">8 restaurants & bars</div>
+            </div>
+          </div>
+
+          <!-- Amenity 4 -->
+          <div class="luxe-amenity-item" data-luxe-animate="fade-up" data-luxe-delay="240">
+            <div class="luxe-amenity-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div class="luxe-amenity-item__label">Butler Service</div>
+              <div class="luxe-amenity-item__desc">Dedicated 24/7 butler</div>
+            </div>
+          </div>
+
+          <!-- Amenity 5 -->
+          <div class="luxe-amenity-item" data-luxe-animate="fade-up" data-luxe-delay="320">
+            <div class="luxe-amenity-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <div class="luxe-amenity-item__label">Water Sports</div>
+              <div class="luxe-amenity-item__desc">Diving, kayaking & sailing</div>
+            </div>
+          </div>
+
+          <!-- Amenity 6 -->
+          <div class="luxe-amenity-item" data-luxe-animate="fade-up" data-luxe-delay="400">
+            <div class="luxe-amenity-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <div>
+              <div class="luxe-amenity-item__label">Kids Club</div>
+              <div class="luxe-amenity-item__desc">The Den children's program</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: GALLERY
+         CMS Bindings: {Gallery Images Multi-Reference}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Hotel Gallery">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">Gallery</p>
+          <!-- CMS Binding: {Hotel Name} -->
+          <h2 class="luxe-h2">Explore Soneva Fushi</h2>
+        </div>
+
+        <div class="luxe-gallery-grid" data-luxe-animate="fade-up">
+          <!-- CMS Binding: {Gallery Image 1} -->
+          <div class="luxe-gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=800&q=80" alt="Soneva Fushi overwater villa" loading="lazy">
+          </div>
+          <!-- CMS Binding: {Gallery Image 2} -->
+          <div class="luxe-gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbec6d?w=800&q=80" alt="Soneva Fushi infinity pool" loading="lazy">
+          </div>
+          <!-- CMS Binding: {Gallery Image 3} -->
+          <div class="luxe-gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80" alt="Soneva Fushi spa treatment" loading="lazy">
+          </div>
+          <!-- CMS Binding: {Gallery Image 4} -->
+          <div class="luxe-gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=800&q=80" alt="Soneva Fushi beach dining" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6: PARENT DESTINATION
+         CMS Bindings: {Destination Reference}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Destination">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">Destination</p>
+          <h2 class="luxe-h2">Located In</h2>
+        </div>
+
+        <div class="luxe-parent-destination" data-luxe-animate="fade-up">
+          <div class="luxe-parent-destination__image">
+            <!-- CMS Binding: {Destination Hero Image} -->
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80" alt="Maldives" loading="lazy">
+          </div>
+          <div class="luxe-parent-destination__content">
+            <!-- CMS Binding: {Destination Category} -->
+            <p class="luxe-eyebrow" style="margin-bottom: var(--space-3);">Island</p>
+            <!-- CMS Binding: {Destination Name} -->
+            <h3 class="luxe-h3" style="margin-bottom: var(--space-3);">Maldives</h3>
+            <!-- CMS Binding: {Destination Short Description} -->
+            <p class="luxe-subtext" style="margin-bottom: var(--space-6);">Paradise found in the heart of the Indian Ocean. Pristine overwater villas, world-class diving, and unparalleled serenity.</p>
+            <!-- CMS Binding: {Destination Slug} -->
+            <a href="/destinations/maldives" class="luxe-btn luxe-btn-secondary">Explore Maldives</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7: SIMILAR HOTELS
+         CMS Bindings: {Similar Hotels Multi-Reference} or filtered by same Destination
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Similar Hotels">
+      <div class="luxe-container">
+        <div class="luxe-section-header" data-luxe-animate="fade-up">
+          <p class="luxe-eyebrow">You May Also Like</p>
+          <h2 class="luxe-h2">Similar Hotels</h2>
+        </div>
+
+        <div class="luxe-related-grid">
+
+          <!-- Hotel Card 1 — CMS Binding: {Similar Hotel Reference} -->
+          <a href="/hotels/four-seasons-maldives" class="luxe-detail-card" data-luxe-animate="fade-up" data-luxe-delay="0">
+            <div class="luxe-detail-card__image">
+              <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80" alt="Four Seasons Maldives" loading="lazy">
+              <div class="luxe-detail-card__badges">
+                <span class="luxe-badge luxe-badge--dark">Exclusive</span>
+              </div>
+            </div>
+            <div class="luxe-detail-card__body">
+              <h4 class="luxe-detail-card__name">Four Seasons Maldives</h4>
+              <p class="luxe-detail-card__meta">Maldives</p>
+              <div class="luxe-detail-card__tags">
+                <span class="luxe-tag">Beach</span>
+                <span class="luxe-tag">Diving</span>
+              </div>
+              <div class="luxe-detail-card__footer">
+                <span class="luxe-detail-card__price">$1,200 <span>/ night</span></span>
+                <div class="luxe-detail-card__rating" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Hotel Card 2 -->
+          <a href="/hotels/one-and-only-reethi-rah" class="luxe-detail-card" data-luxe-animate="fade-up" data-luxe-delay="80">
+            <div class="luxe-detail-card__image">
+              <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80" alt="One&Only Reethi Rah" loading="lazy">
+              <div class="luxe-detail-card__badges">
+                <span class="luxe-badge luxe-badge--light">Editor's Pick</span>
+              </div>
+            </div>
+            <div class="luxe-detail-card__body">
+              <h4 class="luxe-detail-card__name">One&amp;Only Reethi Rah</h4>
+              <p class="luxe-detail-card__meta">Maldives</p>
+              <div class="luxe-detail-card__tags">
+                <span class="luxe-tag">Beach</span>
+                <span class="luxe-tag">Family</span>
+              </div>
+              <div class="luxe-detail-card__footer">
+                <span class="luxe-detail-card__price">$1,500 <span>/ night</span></span>
+                <div class="luxe-detail-card__rating" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Hotel Card 3 -->
+          <a href="/hotels/st-regis-maldives" class="luxe-detail-card" data-luxe-animate="fade-up" data-luxe-delay="160">
+            <div class="luxe-detail-card__image">
+              <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80" alt="St. Regis Maldives" loading="lazy">
+              <div class="luxe-detail-card__badges">
+                <span class="luxe-badge">Spa</span>
+              </div>
+            </div>
+            <div class="luxe-detail-card__body">
+              <h4 class="luxe-detail-card__name">St. Regis Maldives</h4>
+              <p class="luxe-detail-card__meta">Maldives</p>
+              <div class="luxe-detail-card__tags">
+                <span class="luxe-tag">Beach</span>
+                <span class="luxe-tag">Spa</span>
+              </div>
+              <div class="luxe-detail-card__footer">
+                <span class="luxe-detail-card__price">$1,400 <span>/ night</span></span>
+                <div class="luxe-detail-card__rating" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8: INLINE CTA
+         CMS Bindings: {Hotel Name}, {Hotel Slug}, {Destination Slug}
+         ============================================================ -->
+    <section class="luxe-section" aria-label="Inquire About This Hotel">
+      <div class="luxe-container">
+        <div class="luxe-inline-cta" data-luxe-animate="fade-up">
+          <!-- CMS Binding: {Hotel Name} -->
+          <h3>Inquire About Soneva Fushi</h3>
+          <p>Our travel architects will craft the perfect stay tailored to your preferences.</p>
+          <!-- CMS Binding: {Hotel Slug} and {Destination Slug} in URL -->
+          <a href="/contact?source=hotel_detail&hotel=soneva-fushi&destination=maldives" class="luxe-btn luxe-btn-primary">Start Your Inquiry</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 9: BOTTOM CTA
+         ============================================================ -->
+    <section class="luxe-section luxe-section--flush luxe-bottom-cta" aria-label="Begin Your Journey">
+      <div class="luxe-bottom-cta__bg" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80');"></div>
+      <div class="luxe-bottom-cta__overlay"></div>
+      <div class="luxe-bottom-cta__panel" data-luxe-animate="fade-up-scale">
+        <h2>Begin Your Extraordinary Journey</h2>
+        <p class="luxe-subtext">Let our travel architects craft the perfect itinerary for you</p>
+        <a href="/contact?source=hotel_detail_bottom_cta" class="luxe-btn luxe-btn-primary">Plan a Journey Today</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="luxe-footer" role="contentinfo">
+    <div class="luxe-container">
+      <div class="luxe-footer__grid">
+        <div class="luxe-footer__col">
+          <a href="/" class="luxe-footer__logo">LUXE</a>
+          <p class="luxe-subtext">Curated luxury travel experiences crafted by world-class travel architects.</p>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Explore</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/destinations">Destinations</a></li>
+            <li><a href="/hotels">Hotels</a></li>
+            <li><a href="/experiences">Experiences</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Plans</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="/plans/signature">Signature</a></li>
+            <li><a href="/plans/elite">Elite</a></li>
+            <li><a href="/plans/inner-circle">Inner Circle</a></li>
+            <li><a href="/membership">Membership</a></li>
+          </ul>
+        </div>
+        <div class="luxe-footer__col">
+          <h4 class="luxe-footer__heading">Contact</h4>
+          <ul class="luxe-footer__links">
+            <li><a href="mailto:hello@luxetravel.com">hello@luxetravel.com</a></li>
+            <li><a href="tel:+18001234567">+1 (800) 123-4567</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="luxe-footer__bottom">
+        <p>&copy; 2026 LUXE. All rights reserved.</p>
+        <div class="luxe-footer__bottom-links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  
